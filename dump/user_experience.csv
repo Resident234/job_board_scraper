@@ -2996,7 +2996,7 @@ Agile, Scrum, Lean, Kanban. [[AGL]] [[MTH]]
 "6472, 8160, "
 Бэкенд разработчик (Ведущий) • Lead back-end Node js developer
 Январь 2023 — По настоящее время  (3 года)
-"Стэк: Node js, PostgreSQL, Nest js, Prisma js, typescript, docker-compose, docker, RabbitMQ S3-AWS, Grafana, Prometeus, Gitlab CI/CD, Jest, Pytest [[S]]
+"Стэк: Node js, PostgreSQL, Nest js, Prisma js, typescript, docker-compose, docker, RabbitMQ S3-AWS, Grafana, Prometeus, Gitlab CI/CD, Jest, Pytest [[S]] [[SL]]
 Проект по бронированию туров. [[P]] [[S]] [[PW]]
 Обязанности: [[S]]
 - Проектирование и разработка высоконагруженных микросервисов и базы данных с нуля. [[S]] [[PW]]
@@ -3018,7 +3018,7 @@ Agile, Scrum, Lean, Kanban. [[AGL]] [[MTH]]
 "6473, 8160, "
 Бэкенд разработчик (Ведущий) • Ведущий разработчик node.js
 Сентябрь 2023 — Сентябрь 2024  (1 год и 1 месяц)
-"Стэк: javascript, postgresql, Linux, express, nest.js, telegraf, SoftEther, puppeteer.js, Gitlab CI/CD, pytest, grpc. [[S]]
+"Стэк: javascript, postgresql, Linux, express, nest.js, telegraf, SoftEther, puppeteer.js, Gitlab CI/CD, pytest, grpc. [[S]] [[SL]]
 Обязанности: [[S]]
 - Проектирование и разработка с нуля высоконагруженных микросервисов. [[S]] [[D]]
 - улучшение качества и удобства поддержки кода. [[S]] [[D]]
@@ -4034,7 +4034,7 @@ Dev/ops [[S]]
 - Непрерывная интеграция и доставка (CI/CD) [[S]]
 - Покрытие кода unit/integration тестами (>80%) [[S]] [[M]]
 - Мониторинг, логирование и alerting (Grafana/ELK) [[S]] [[T]]
-стэк: yii2, memcache, redis, mysql/postgresql, mongodb, rest-api/gRPC, swagger, docker, ansible, reactjs, unit-test, git-lab, git-deploy, jira, postman collection, kafka, golang" [[S]]
+стэк: yii2, memcache, redis, mysql/postgresql, mongodb, rest-api/gRPC, swagger, docker, ansible, reactjs, unit-test, git-lab, git-deploy, jira, postman collection, kafka, golang" [[S]] [[SL]]
 -----------
 "6032, 10227, "
 Инженер-программист
@@ -4749,7 +4749,7 @@ UX проектировщик
 Апрель 2025 — По настоящее время  (9 месяцев)
 "Backend:
 - Разработки, сопровождение и рефакторинг нового продукта компании в рамках платформы компании. (NDA) [[D]]
-Стэк:.Net 8, Linq2Db, PostgreSql, Fluent API + REST, Swagger. [[D]]
+Стэк:.Net 8, Linq2Db, PostgreSql, Fluent API + REST, Swagger. [[D]] [[SL]]
 Достижения:
 - Разработка и внедрение документации Swagger на проекте с нуля. Классификация, генерация примеров, описания, теги и пр. [[D]] [[DOC]]
 - Приведение всего многообразия API к единому стандарту Fluent API + REST + MinimalApiBuilder. [[D]]
@@ -4773,7 +4773,7 @@ Backend:
 - Разработка, сопровождение, рефакторинг бэк сервисов для систем документооборота [[D]]
 - Разработка интеграции со СМЭВ 2 и 3. (+Крипто [[D]]
 Про подписание)
-Стэк:Бэк: .Net Framework 4.7 и .Net Core 3, .Net 5 и 8. EF Core.
+Стэк:Бэк: .Net Framework 4.7 и .Net Core 3, .Net 5 и 8. EF Core. [[SL]]
 Вспомогательный разработчик (Middle, Middle-):WEB: разработка и поддержка сайтов на .Net Core + Blazor. [[D]]
 Достижения:
 - Рефакторинг кодовой базы на современные реалии и для соответствия принципам ООП, Solid и DDD. (Legace > 10 лет) [[D]] [[MTH]]
@@ -5931,13 +5931,13 @@ VEKA
 Разработал архитектуру внутреннего бота на основе Slack API для нужд компании. Реализовал механизм нотификации сотрудников о важных событиях, учитывая при этом таймзону в которой находится сотрудник. В работе использовал Redis, Celery. Также реализовал функциональность подписок на различные виды событий. [[M]]
 Проект №2
 Участвовал в разработке SDK для Electronic Laboratory Notebook.Position: Middle Python developer
-Стэк: Python, Pydantic, PyTest, Pandas, Mypy
+Стэк: Python, Pydantic, PyTest, Pandas, Mypy [[SL]]
 Интегрировал взаимодействие со сторонней системой - через открытый API. Вся функциональность была построена на типах.
 Реализовал генерацию html-отчетов сущностей системы.
 Настроил логирование в библиотеке.
 Занимался архитектурой новых сущностей, покрывал их тестами используя при этом pytest, mock.
 Проект №3Разработка системы бэкапа для Electronic Laboratory Notebook заказчика.Position: Middle Python developer
-Стэк: Python,FastAPI,asyncio, AWS, AWS S3, Apache AirFlow, Pydantic, PyTest, Pandas, Mypy
+Стэк: Python,FastAPI,asyncio, AWS, AWS S3, Apache AirFlow, Pydantic, PyTest, Pandas, Mypy [[SL]]
 Отвечал за архитектуру сущностей и логику их взаимодействия при бэкапе системы.
 Участвовал в реализации функциональности восстановления системы из бэкапа."
 ===========
@@ -9957,11 +9957,11 @@ Sotftware Developer
 Ведущий инженер-разработчик(Frontend)
 Ноябрь 2021 — По настоящее время  (4 года и 2 месяца)
 "1. UI Компонента подготовки данных
-Стэк: Vue 2, Vuetify, Vuex Vue Router, OpenApi, TypeScript.
+Стэк: Vue 2, Vuetify, Vuex Vue Router, OpenApi, TypeScript. [[SL]]
 2. UI Управление запуском процесса загрузки исторических данных реестровых записей и процесса актуализации данных реестровых записей
-Стэк: Quasar 2, Typescript, Pinia, OpenApi, FSD. [[D]]
+Стэк: Quasar 2, Typescript, Pinia, OpenApi, FSD. [[D]] [[SL]]
 3.UI Подсистемы обеспечения качества данных (ПОКД)
-Стэк: Quasar 2, Typescript, Pinia, OpenApi, FSD.В двух проектах внедрил FSD архитектуру. В 3-х проектах интегрировал форматер кода Dprint. Провёл митап по Dprint для всей компании, а так же был докладчиком на внешнем митапе по frontend разработке от компании Evrone c докладом: Dprint - форматирование на максимальной скорости." [[CONF]]
+Стэк: Quasar 2, Typescript, Pinia, OpenApi, FSD.В двух проектах внедрил FSD архитектуру. В 3-х проектах интегрировал форматер кода Dprint. Провёл митап по Dprint для всей компании, а так же был докладчиком на внешнем митапе по frontend разработке от компании Evrone c докладом: Dprint - форматирование на максимальной скорости." [[CONF]] [[SL]]
 -----------
 "7905, 10608, 34721"
 Ведущий разработчик(Frontend)
@@ -11955,12 +11955,12 @@ Curbside Pickup предназначался для сортировщиков �
 - Получение уведомления об изменения статуса товаров (использовали [[S]]
 PusherSwift для работы с пушами) [[S]]
 - В дизайне проекта использовали компоненты в стиле Material Design, для их реализации юзали MaterialComponents библиотеку. [[S]]
-Стэк: PusherSwift, MVVM, MaterialComponents [[S]]
+Стэк: PusherSwift, MVVM, MaterialComponents [[S]] [[SL]]
 
 2. Sorter модуль. Схожий функционал с Curbside Pickup но используемый в основном проекте как модуль (подключали модули через GitSubmodule). [[S]]
 - Разработка переиспользуемых UI компонентов [[S]]
 - Хранение и работа с данными в локальной БД (использовали CoreData) [[S]]
-Стэк: MVVM, CoreData, Regex" [[S]]
+Стэк: MVVM, CoreData, Regex" [[S]] [[SL]]
 -----------
 "2341, 10727, "
 Разработчик приложений (Ведущий) • Старший iOS разработчик
@@ -11973,7 +11973,7 @@ PusherSwift для работы с пушами) [[S]]
 - Внедрил YooMoney SDK для возможности доната не покидая приложения (возможность оплаты с помощью банковской карты и ApplePay) [[D]]
 ... и работа над другими разными фичами, которые поступали от product менеджера.
 
-Стэк: MVVM-C, RxSwift, SnapKit, GRDB, SwiftGen, YooMoney"
+Стэк: MVVM-C, RxSwift, SnapKit, GRDB, SwiftGen, YooMoney [[SL]]"
 -----------
 "2342, 10727, 61816"
 Разработчик мобильных приложений (Младший) • iOS developer
@@ -12002,14 +12002,14 @@ PusherSwift для работы с пушами) [[S]]
 - Сложная верстка схем посадочных мест разных видов самолетов. Для этой цели использовали UICollectionView вместе с composition layout. [[S]]
 
 Получил хороший опыт в плане общения с заказчиками, планирования и обсуждения задач [[S]]
-Стэк: Socket.IO, SwiftMessages, SnapKit, RxSwift [[S]]
+Стэк: Socket.IO, SwiftMessages, SnapKit, RxSwift [[S]] [[SL]]
 
 2. Shrott - клиент для металлургической компании. Приложения предназначалась для клиентов компании, с личным кабинетом, c историей сдачи лома, с бонусами. [[S]]
 Из работы можно выделить: [[S]]
 - личный кабинет со всей историей и бонусами [[S]]
 - отображения на карте пункты приема метала, при выборе пункта с карты отображалась дополнительная информация. [[S]]
 - карточка в личном кабинете, который сканируется с приложения при сдачи лома. [[S]]
-Стэк: MVVM, YandexMapKit, XCoordinator/RxSwift, Firebase [[S]]
+Стэк: MVVM, YandexMapKit, XCoordinator/RxSwift, Firebase [[S]] [[SL]]
 
 3. Добро маркет - приложения для возможности покупать продукты онлайн с доставкой не выходя из дома. [[S]]
 Основной функционал: [[S]]
@@ -12018,16 +12018,16 @@ PusherSwift для работы с пушами) [[S]]
 - Возможность сканировать продукт и поиска в магазине [[S]]
 - Онлайн оплата товаров с помощью YooMoney SDK (с помощью карты и ApplePay) [[S]]
 - Профиль с личными данными пользователя для доставки продуктов [[S]]
-Стэк: YooMoney SDK, Swinject, SnapKit, Firebase/RemoteConfig, SwiftGen [[S]]
+Стэк: YooMoney SDK, Swinject, SnapKit, Firebase/RemoteConfig, SwiftGen [[S]] [[SL]]
 
 4. Водительское Такси 05 - клиент для водителей сервиса Такси 05. [[S]]
 Сложный и интересный проект с использованием протокола SwiftProtobuf для обмена данными, с построением маршрута, с отображением загруженности дороги и с получением пушей. [[S]]
-Стэк: SwiftProtobuf, GoogleMaps, Firebase, MVVM+RxSwift [[S]]
+Стэк: SwiftProtobuf, GoogleMaps, Firebase, MVVM+RxSwift [[S]] [[SL]]
   5. Apatris.io - участвовал в разработке крипто-кошелька. Подключился к проекту в процессе разработки. Работа велась в команде из двух iOS'ков, я отвечал за UI-верстку, старший разработчик отвечал за KMM. Так же упоминается в статье. [[S]]
-Стэк: Стэк: KMM, MVC, R.swift, Alamofire, Locksmith, Realm [[S]]
+Стэк: Стэк: KMM, MVC, R.swift, Alamofire, Locksmith, Realm [[S]] [[SL]]
 
 6. Haraba - работал в команде Хараба с Июля по Декабрь 2021-го года. Занимался реализацией новых фичей и доработкой/исправлением старых. [[S]]
-Стэк: MVP, RxSwfit, Kingfisher, PanModal, Macaw" [[S]]
+Стэк: MVP, RxSwfit, Kingfisher, PanModal, Macaw" [[S]] [[SL]]
 ===========
 "8756, 10728, "
 Инженер по ручному тестированию (Средний) • Quality assurance engineer (тестировщик)
@@ -12588,7 +12588,7 @@ UI/UX дизайнер (Младший) •
 Фронтенд разработчик (Средний) • Специалист по разработке
 Декабрь 2023 — По настоящее время  (2 года и 1 месяц)
 "Разрабатывал ИС для автоматизации процессов заказа услуг. [[PDS]]
-Стэк: React, Typescript, Redux Toolkit, RTK Query, Webpack, Feature-Sliced Design
+Стэк: React, Typescript, Redux Toolkit, RTK Query, Webpack, Feature-Sliced Design [[SL]]
 
 Контрибьютил в opensource UI-kit от Газпромнефти (@consta/uikit).
 
@@ -12647,7 +12647,7 @@ Junior frontend developer
 Junior frontend developer -> Middle frontend developer
 Август 2019 — Февраль 2021  (1 год и 7 месяцев)
 "Работал с большим количеством проектов, занимаясь как рефакторингом кода, так и разработкой нового функционала.
-Стэк технологий: Vue.js/Vuex/Vue-route.
+Стэк технологий: Vue.js/Vuex/Vue-route. [[SL]]
 Проекты, в разработке которых я принимал участие:
 GTRS (https://gtrsinspect.com/) Разработка нового функционала проекта, работа с большим количеством форм и их валидацией при помощи VeeValidate, логика взаимодействия пользователей с разными уровнями доступа/разным функционалом. Большое количество рефакторинга старого кода. Стэк: Vue.js/Vuex/Vue-router/VeeValidate/axios.NXTTРабота с картой Leaflet, мелкие задачи по исправлению различных багов, доработка функционала, рефакторинг. Написание логики повторной авторизации. Стэк: Vue.js/Vuex/Vue-router/Leaflet/axios.ОАК (платформа внутреннего документооборота) [[PURL]]
 Работа с формами и их валидацией при помощи VeeValidate, разработка базовых компонентов, анимации. Исправление различных багов, рефакторинг. Стэк: Vue.js/Vuex/Vue-router/VeeValidate/axios.
@@ -13373,7 +13373,7 @@ Fullstack-разработчик
 "Участвовал в крупных проектах для государственных организаций, работая в команде из 5+ подрядных компаний.
 Реализовал SOAP-сервисы для обмена данными между внутренними и внешними системами. [[D]]
 Вел разработку проектов с нуля: архитектура, backend и интеграции (под NDA). [[AP]]
-Используемый стек: PHP, Yii2, MySQL, jQuery, XML, SOAP, REST API."
+Используемый стек: PHP, Yii2, MySQL, jQuery, XML, SOAP, REST API. [[SL]]"
 -----------
 "6209, 10914, "
 Веб-разработчик
@@ -14621,7 +14621,7 @@ GitHub - https://github.com/stafeeff-dmitrij/dishes-menu-api [[PURL]]"
 Апрель 2025 — По настоящее время  (9 месяцев)
 "Backend:
 - Разработки, сопровождение и рефакторинг нового продукта компании в рамках платформы компании. (NDA) [[D]]
-Стэк:.Net 8, Linq2Db, PostgreSql, Fluent API + REST, Swagger. [[D]]
+Стэк:.Net 8, Linq2Db, PostgreSql, Fluent API + REST, Swagger. [[D]] [[SL]]
 Достижения:
 - Разработка и внедрение документации Swagger на проекте с нуля. Классификация, генерация примеров, описания, теги и пр. [[D]] [[ACH]] [[DOC]]
 - Приведение всего многообразия API к единому стандарту Fluent API + REST + MinimalApiBuilder. [[D]] [[ACH]]
@@ -14645,7 +14645,7 @@ Backend:
 - Разработка, сопровождение, рефакторинг бэк сервисов для систем документооборота [[D]]
 - Разработка интеграции со СМЭВ 2 и 3. (+Крипто [[D]]
 Про подписание)
-Стэк:Бэк: .Net Framework 4.7 и .Net Core 3, .Net 5 и 8. EF Core.
+Стэк:Бэк: .Net Framework 4.7 и .Net Core 3, .Net 5 и 8. EF Core. [[SL]]
 Вспомогательный разработчик (Middle, Middle-):WEB: разработка и поддержка сайтов на .Net Core + Blazor. [[D]]
 Достижения:
 - Рефакторинг кодовой базы на современные реалии и для соответствия принципам ООП, Solid и DDD. (Legace > 10 лет) [[D]] [[MTH]] [[ACH]]
@@ -15327,20 +15327,20 @@ Product Marketer + UX/CX researcher (Старший) •
 "Разработка геоинформационной системы. React, Maplibre/deck.gl Большой объём данных, WebSocket, WebWorker
 - Разработка и поддержка клиентской части веб-приложения [[PDS]]
 - Оптимизация алгоритмов для рендеринга большого объёма данных [[DP]]
-Стэк: React 19, Jira, GitLab, Maplibre, Deck.gl
+Стэк: React 19, Jira, GitLab, Maplibre, Deck.gl [[SL]]
 - Статья по результатам https://habr.com/ru/articles/922388/"
 -----------
 "896, 11032, "
 Фронтенд разработчик (Старший) • Frontend developer
 Март 2023 — Октябрь 2023  (8 месяцев)
 "Разработка frontend части документооборота. Взаимодействие с backend.
-Стэк: Angular 18+, NgRx, Jest, Jira, GitLab" [[DELETE]]
+Стэк: Angular 18+, NgRx, Jest, Jira, GitLab" [[DELETE]] [[SL]]
 -----------
 "897, 11032, 34"
 Фронтенд разработчик (Старший) • Frontend developer
 Июль 2019 — Март 2023  (3 года и 9 месяцев)
 "Участие в различных проектах Тинькофф Бизнес. Справочники, Валютные платежи.
-Стэк: Angular 16+, NgRx, Jest, Cypress, Jira, GitLab [[NOLABEL]]"
+Стэк: Angular 16+, NgRx, Jest, Cypress, Jira, GitLab [[SL]]"
 ===========
 "2471, 11034, "
 Архитектор информационной безопасности (Ведущий) • Прикладной Архитектор по РБПО & SSDLC & DevSecOps
@@ -15608,7 +15608,7 @@ Git, Puppeteer, Docker, CI/CD (GitHub Actions / GitLab CI)" [[T]]
 Реализовал Telegram чат-бота с мини-приложением, расширив каналы взаимодействия пользователей с продуктом [[PDS]]
 Подобрал и внедрил специализированные JS-библиотеки.
 Участвовал в постоянных code-review, рефакторингу, помощи своим коллегам
-Стэк: Ruby On Rails 7, Ruby 3.3, Kafka, PostgreSQL, Yandex Cloud"
+Стэк: Ruby On Rails 7, Ruby 3.3, Kafka, PostgreSQL, Yandex Cloud [[SL]]"
 -----------
 "7652, 11049, 43506"
 Бэкенд разработчик (Старший) • Ruby on Rails Developer
@@ -15628,7 +15628,7 @@ Git, Puppeteer, Docker, CI/CD (GitHub Actions / GitLab CI)" [[T]]
 "Проектная работа. Проектирование и разработка внутреннего сервиса компании. [[PDS]]
 Спроектировал, разработал и сверстал приложение для показа рекламы в заведениях. [[D]] [[PDS]]
 В процессе были использованы подходы к проектированию высоконагруженных систем.
-Стэк: Ruby 2.7.1, Rails 5.2, PSQL 12, Capistrano"
+Стэк: Ruby 2.7.1, Rails 5.2, PSQL 12, Capistrano [[SL]]"
 -----------
 "7654, 11049, "
 Бэкенд разработчик (Средний) • Ruby on Rails Developer
@@ -15637,7 +15637,7 @@ Git, Puppeteer, Docker, CI/CD (GitHub Actions / GitLab CI)" [[T]]
 В ходе работы были оптимизированы ресурсоемкие запросы агрегации неоднородных данных. Разработаны модули внешнего обогащения с помощью различных партнерских API. Перенесен на Ruby on Rails внутренний проект с PHP. Приняты решения по изменению архитектуры и рефакторингу большей части всего приложения. Ну и само собой расширен весь базовый функционал по требованиям заказчика.
 В процессе также стояла задача полностью переверстать проект, с использованием haml, less, coffeescript, turbo-rails.
 Получен дополнительный опыт поддержки отдельного модуля приложения на PHP, redis.
-Стэк: Ruby 2.3, Ruby 2.7.1, Rails 4.3.5, Rails 5.2, PSQL 12, Capistrano, PHP 5.6"
+Стэк: Ruby 2.3, Ruby 2.7.1, Rails 4.3.5, Rails 5.2, PSQL 12, Capistrano, PHP 5.6 [[SL]]"
 -----------
 "7655, 11049, "
 Веб-разработчик • Web developer
@@ -15646,7 +15646,7 @@ Git, Puppeteer, Docker, CI/CD (GitHub Actions / GitLab CI)" [[T]]
 В процессе работы также пришлось освоить большое количество CMS, подходов к разработке как небольших порталов, так и внедрении сложных систем, интернет магазинов, сервисов по продаже билетов.
 В обязанности входило ведение проектов, разработка концепций и защита оных перед заказчиками, верстка, добавление фичей, отчетностей, модулей и систем для автоматизации бизнес процессов, ввел администрирование серверов.
 
-Стэк: Ruby on Rails, Sinatra, PHP, Laravel, 1C, Python, Django, Less, Sass, CSS, JavaScript [[NOLABEL]]"
+Стэк: Ruby on Rails, Sinatra, PHP, Laravel, 1C, Python, Django, Less, Sass, CSS, JavaScript [[SL]]"
 -----------
 "9047, 11050, "
 Программист С#
@@ -16241,7 +16241,7 @@ Fullstack-разработчик
 Август 2021 — Февраль 2022  (7 месяцев)
 "Поддержка дилерского портала
 
-Стек: .NET Core 2.1 + Angular 2 (6)" [[DELETE]]
+Стек: .NET Core 2.1 + Angular 2 (6)" [[DELETE]] [[SL]]
 -----------
 "2868, 11089, 43458"
 Продуктовый дизайнер (Ведущий) • Руководитель отдела UX дизайна
@@ -20167,7 +20167,7 @@ API-тестирование и частичная автоматизация в
 - Создал CRM-систему для KOL (key opinion leaders), интегрируя Redis и PostgreSQL, [[D]]
 — обработка 1000 взаимодействий в день. [[D]]
 - Возглавил техчасть отборочных на M3 World Championship для NA, развернув инфраструктуру за 2 недели, обеспечив uptime 99.9% для 50 000 участников. [[M]]
-Стэк: Golang, Node.js, Docker, SQL (PostgreSQL, MariaDB, SQLite), ORM/запросы, NoSQL (Redis), Git (GitHub), Linux (Ubuntu 20.04), Nginx." [[M]] [[MIS]]
+Стэк: Golang, Node.js, Docker, SQL (PostgreSQL, MariaDB, SQLite), ORM/запросы, NoSQL (Redis), Git (GitHub), Linux (Ubuntu 20.04), Nginx." [[M]] [[MIS]] [[SL]]
 -----------
 "8015, 12538, "
 C++/Python Developer (Младший) • C++/Python Developer
@@ -21789,9 +21789,9 @@ BitZlato — один из крупнейших p2p-обменников в СН
 Фронтенд разработчик • Frontend-разработчик
 Декабрь 2020 — Сентябрь 2021  (10 месяцев)
 "Работа с клиентским приложением крупного российского банка, адаптация приложения под средства чтения контента для людей с ограниченными возможностями
-Стэк: Vue, Vuex, Nuxt, TypeScript
+Стэк: Vue, Vuex, Nuxt, TypeScript [[SL]]
 Разработка оптового-интернет магазина и админпанели. Реализация клиент-серверного взаимодействия. Написание функциональных компонентов с использованием React-хуков. Взаимодействие компонентов с Redux-store. Работа с dadata, формами, jwt, local storage [[DP]] [[D]]
-Стэк: React, Redux, Redux Toolkit, Next, TypeScript
+Стэк: React, Redux, Redux Toolkit, Next, TypeScript [[SL]]
 Использованные библиотеки: lodash, bootstrap, axios"
 -----------
 "2252, 13014, "
@@ -21881,7 +21881,7 @@ DevOps-инженер (Младший) • DevOps-инженер
 "Проект: Разработка бэкенда e-commerce платформы. [[PH]]
 Задачи: Реализация бэкенда и фронтенда отдельных сервисов на Blazor. Разработка и управление базами данных, написание SQL запросов, работа с ORM. Поддержка и рефакторинг. [[DP]]
 Достижения: Разработал и внедрил минимальную систему антифрод, систему черных и белых списков подсетей, повысив безопасность платформы. Реализовал алгоритм разделения заказов между несколькими поставщиками.
-Стэк: .NET 8, ASP.NET MVC, RPC, PostgreSQL, RabbitMQ, xUnit, Serilog, Quartz, Docker."
+Стэк: .NET 8, ASP.NET MVC, RPC, PostgreSQL, RabbitMQ, xUnit, Serilog, Quartz, Docker. [[SL]]"
 -----------
 "8181, 13063, "
 Бэкенд разработчик (Средний) • .NET Backend Developer
@@ -21889,7 +21889,7 @@ DevOps-инженер (Младший) • DevOps-инженер
 "Проект: Цифровая медицинская экосистема. Справочники. [[PH]]
 Задачи: Реализация нового функционала, поддержка существующего.
 Достижения: Разработал и внедрил управление справочниками и синхронизацию данных с другими сервисами.
-Стэк: ASP.NET MVC, .NET Core 2.1, 3.1, MSSQL, WEB Api, REST, Dapper, RabbitMQ, Microservices."
+Стэк: ASP.NET MVC, .NET Core 2.1, 3.1, MSSQL, WEB Api, REST, Dapper, RabbitMQ, Microservices. [[SL]]"
 -----------
 "8182, 13063, "
 bim-координатор
@@ -25292,7 +25292,7 @@ Dev/ops [[S]]
 - Непрерывная интеграция и доставка (CI/CD) [[S]]
 - Покрытие кода unit/integration тестами (>80%) [[S]] [[M]]
 - Мониторинг, логирование и alerting (Grafana/ELK) [[S]] [[T]]
-стэк: yii2, memcache, redis, mysql/postgresql, mongodb, rest-api/gRPC, swagger, docker, ansible, reactjs, unit-test, git-lab, git-deploy, jira, postman collection, kafka, golang" [[S]]
+стэк: yii2, memcache, redis, mysql/postgresql, mongodb, rest-api/gRPC, swagger, docker, ansible, reactjs, unit-test, git-lab, git-deploy, jira, postman collection, kafka, golang" [[S]] [[SL]]
 -----------
 "5569, 15421, "
 Инженер-программист
@@ -26619,7 +26619,7 @@ Frontend Developer
 Бэкенд разработчик (Старший) • Senior Back-end Developer
 Февраль 2025 — Август 2025  (7 месяцев)
 "Разработка новых фич и сопровождение монолита, код ревью коллег, рефакторинг устаревших участков кода. [[D]]
-Стэк: symfony5.4, php 8.1"
+Стэк: symfony5.4, php 8.1 [[SL]]"
 -----------
 "8209, 15465, 5409"
 Бэкенд разработчик (Старший) • backend developer
@@ -27375,7 +27375,7 @@ Team Lead/ Delivery Manager
 Ноябрь 2015 — Август 2017  (1 год и 10 месяцев)
 "Компания: ""585GOLD"", cеть ювелирных магазинов. [[S]] [[C]]
 Основной продукт: интернет-магазин zoloto585.ru [[S]]
-Стэк: PHP/Bitrix24/JS/LESS/БЭМ [[S]]
+Стэк: PHP/Bitrix24/JS/LESS/БЭМ [[S]] [[SL]]
 Команда: 6 человек (дизайнер, 2 бэкенда, 3 фронтенда) [[S]]
 Роль: frontend-разработчик, верстальщик [[S]] [[RM]]
 Типовой функционал: [[S]]
@@ -30391,7 +30391,7 @@ Soft skills:
 - Подключение платежных систем [[D]]
 - Интеграция игровых сервисов [[D]]
 - Настройка конфигурации сервера (NGINX, Supervisor) [[T]]
-Стек технологий: Django Rest;
+Стек технологий: Django Rest; [[SL]]
 Frontend: Vue.js"
 ===========
 "7144, 15575, 84"
@@ -32228,7 +32228,7 @@ bitrix-разработчик
 
 Проекты реализованы с нуля с применением архитектурной методологии Feature-Sliced Design (FSD).
 
-Используемый стек: Next.js ( App Router ) / React / TypeScript / Zod / Redux Toolkit / TailwindCSS.
+Используемый стек: Next.js ( App Router ) / React / TypeScript / Zod / Redux Toolkit / TailwindCSS. [[SL]]
 Написание, поддержка и переиспользование UI-компонентов, адаптация под дизайн-систему, адаптивная и кроссбраузерная верстка на SASS и TailwindCSS. Акцент на семантике и доступности. [[D]]
 
 Оптимизация производительности и повышение SEO крупного интернет-магазина prisradar.no. Упор на скорость загрузки страниц.
@@ -33324,7 +33324,7 @@ Code Review [[D]]
 Бэкенд разработчик (Старший) • Разработчик SQL
 Февраль 2025 — По настоящее время  (11 месяцев)
 "Разработка на T-SQL, Reporting service Проект - сопряжение справочника ЦКС (центральный клиентский справочник) с Московской биржей MOEX. Обогащение клиентских данных. Обязанности - разработка внутренней логики на стороне MS SQL, разработческое тестирование моего проекта (rest API + Postman). Команда проекта - два разработчика включая меня. [[DP]]
-Технологии: T-SQL"
+Технологии: T-SQL [[SL]]"
 -----------
 "3861, 15804, "
 Главный разработчик SQL
@@ -37108,7 +37108,7 @@ AuthKey — мультиплатформенная KMP-библиотека дл
 - Проектирование контрактов взаимодействия внутри системы [[D]] [[PW]]
 - Работа с требованиями БА (работа в команде была устроена без СА) [[D]] [[PW]]
 - Участие в разборе инцидентов [[D]] [[PW]]
-Стек:Kotlin;
+Стек:Kotlin; [[SL]]
 Spring boot;
 kotest, mockk;
 PostgreSQL;
@@ -40283,7 +40283,7 @@ DevOps: 2 специалиста [[S]]
 Полностью декомпозировал и уточнял детали у бизнеса по сбору метрик на проекте. В результате собралнеобходимые метрики из разных сервисов команды, подготовил дашборды с бизнес-метриками и метриками спользовательской активностью [[RES]]
 Мигрировал данные с Vertica на Trino. Оптимизировал Trino кластер для более эффективной работы сданными
 Полностью лидил и реализовал стрим с заменой оркестрации Airflow на Kubeflow
-Стэк: Python3, Go, Aiohttp, PostgreSQL, Trino, Vertica, Kafka" [[M]]
+Стэк: Python3, Go, Aiohttp, PostgreSQL, Trino, Vertica, Kafka" [[M]] [[SL]]
 -----------
 "1244, 16508, 22"
 Бэкенд разработчик (Старший) •
@@ -40306,7 +40306,7 @@ Kubernetes, Docker"
 Август 2022 — Февраль 2024  (1 год и 7 месяцев)
 "Работал над WMS системой. Конкретнее, расширял API, интегрировался с внутренними сервисами, оптимизировал запросы в PostgreSQL, ClickHouse. Реализовал складские операции, контроль остатков и сроков годности продуктов, подсчет аналитических метрик по складу realtime. Реализовал тг-бота для директоров склада и супервайзеров, для обработки критических событий на складе. Проект писали по TDD (покрытие более 90%). [[DP]]
 Активное взаимодействие с продуктовой командой для анализа требований и определения приоритетных задач, которые непосредственно влияли на бизнес-процессы.
-Стэк:Python3, Aiohttp, pytestPostgreSQL, MongoDB, ClickHouseSQSKubernetes, Docker"
+Стэк:Python3, Aiohttp, pytestPostgreSQL, MongoDB, ClickHouseSQSKubernetes, Docker [[SL]]"
 -----------
 "1246, 16508, 59043"
 Бэкенд разработчик (Средний) • Python разработчик
@@ -42334,7 +42334,7 @@ QA Manual
 Разработал сервис для эффективного/асинхронного обхода графа, рассчитанный на +50к RPSПереработал формат хранения данных в MongoDB, что привело к увеличению среднего RPS в 2.6 раз [[RES]]
 Внедрил централизованный конфиг для multi-tenant системы с использование Vault хранилища
 Ускорил взаимодействие с Kafka на 35% путем расширения настроек и рефакторингом корпоративного драйвера [[S]] [[M]]
-Стэк: Golang, Python, Kafka, PostgreSQL, MongoDB, S3, Redis, Kubernetes, Microservices, Grafana" [[S]]
+Стэк: Golang, Python, Kafka, PostgreSQL, MongoDB, S3, Redis, Kubernetes, Microservices, Grafana" [[S]] [[SL]]
 -----------
 "3824, 17342, "
 Бэкенд разработчик (Средний) • Java-разработчик
@@ -42352,7 +42352,7 @@ QA Manual
 Июнь 2021 — Октябрь 2021  (5 месяцев)
 "Разрабатывал desktop приложение на Python для проверки результатов методов CAE с использованием метода Монте-Карло. [[PDS]]
 Разрабатывал С++ приложение для работы с MDB при помощи Qt5 [[PDS]]
-Стэк: C++, Python, SQL, Linux"
+Стэк: C++, Python, SQL, Linux [[SL]]"
 ===========
 "9673, 17393, 24"
 Инженер по ручному тестированию (Средний) • Инженер по тестированию
@@ -43022,7 +43022,7 @@ UX/UI-дизайн мобильного приложения
 Роль: Product Owner Метрики: Снижение ошибок в отчётах на 100%. [[P]]Инструменты и технологии
 Аналитика: SQL (PostgreSQL), Power BI.
 Управление: Trello, Jira, Confluence, Miro (для CJM).
-Стэк: Микросервисная архитектура, Разработан в виде SaaS сервиса со своей админкой. Docker, Git, C#, Лифлет, web/GeoServer, PostgreSQL." [[M]] [[MIS]]
+Стэк: Микросервисная архитектура, Разработан в виде SaaS сервиса со своей админкой. Docker, Git, C#, Лифлет, web/GeoServer, PostgreSQL." [[M]] [[MIS]] [[SL]]
 -----------
 "5363, 17742, "
 Директор проекта (Ведущий) • Product owner
@@ -45046,7 +45046,7 @@ Fullstack разработчик в рамках нескольких проек
 Код-ревью [[D]]
 Рефакторинг существующего кода [[D]]
 Написание тестов [[D]]
-Стек:clojure
+Стек:clojure [[SL]]
 sql(clickhouse)gitlab ci/cdjenkins
 docker
 bash
@@ -45898,7 +45898,7 @@ Java-разработчик
 - Оптимизировал работу с кешем, заменив Spring Simple Cache на Redis, что позволило устранить утечку памяти, вызванную отсутствием TTL в старом решении [[S]] [[MIS]] [[PW]]
 - Внедрил асинхронную обработку запросов, что позволило понизить среднюю нагрузку системы на 30%, обеспечив более стабильную работу при высоких нагрузках [[S]] [[M]] [[MIS]] [[PW]]
 
-Стэк: Java SE, Spring Framework (Data, JPA, Cloud, Security), Spring Boot, PostgreSQL, Redis, ClickHouse, Apache Kafka, ELK, Grafana, Prometheus, JUnit, Maven, Docker, Kubernetes, Gitlab CI, Jira, Confluence." [[S]] [[T]]
+Стэк: Java SE, Spring Framework (Data, JPA, Cloud, Security), Spring Boot, PostgreSQL, Redis, ClickHouse, Apache Kafka, ELK, Grafana, Prometheus, JUnit, Maven, Docker, Kubernetes, Gitlab CI, Jira, Confluence." [[S]] [[T]] [[SL]]
 -----------
 "9941, 22029, "
 Java-разработчик
@@ -46374,7 +46374,7 @@ Upscaler - Enhance image resolution with AIFace swapper - замена лиц с
 Фронтенд разработчик (Младший) •
 Январь 2024 — Май 2024  (5 месяцев)
 "Приложение для проведения тестирования
-Стэк: React, Vite, TypeScript, React Router, axios + Tanstack Query, React Hook Form + zod
+Стэк: React, Vite, TypeScript, React Router, axios + Tanstack Query, React Hook Form + zod [[SL]]
 - Выбрал стэк и выстроил архитектуру проекта [[D]]
 - Настроил eslint, prettier
 - Реализовал:
@@ -46568,14 +46568,14 @@ https://github.com/MikRyam/RNG-website [[PURL]]
 Фронтенд разработчик • Frontend-разработчик
 Январь 2022 — По настоящее время  (4 года)
 "• Командная разработка: проект Connect IT(Frontend Team Lead)
-Стек: React
+Стек: React [[SL]]
 Описание: Сайт-агрегатор посвященный IT мероприятиям.
 - Распределение, декомпозиция задач внутри команды; [[D]]
 - Daily SCRUM; [[D]]
 - Тесное взаимодействие с блоками UX/UI, QA, Backend; [[D]] [[RM]]
 Ссылка на репозиторий
 • Участие в кросс - функциональном Хакатоне: Яндекс Маркет x Яндекс Практикум(Frontend-разработчик) [[D]]
-Стек: React
+Стек: React [[SL]]
 Описание: Разработка ML - продукта и интерфейса серфиса упаковщика.
 - Daily SCRUM; [[D]]
 - Тесное взаимодействие с блоками UX/UI, Backend; [[D]] [[RM]]
@@ -47227,7 +47227,7 @@ Frontend-JavaScript Developer
 Протестировали приложения с помощью Jest и Enzyme, чтобы убедиться в высоком качестве и отсутствии ошибок в коде.
 Использовал Webpack для сборки и оптимизации кода для производства. [[D]]
 Работал в гибкой среде, используя JIRA для управления проектами и Git для контроля версий. [[D]]
-Стек приложений: JavaScript, React, React-router, HTML, CSS, Styled Components, Bootstrap, Reactstrap, Redux, Jest."
+Стек приложений: JavaScript, React, React-router, HTML, CSS, Styled Components, Bootstrap, Reactstrap, Redux, Jest. [[SL]]"
 -----------
 "8745, 23111, "
 Fullstack разработчик JavaScript (Node.js)
@@ -47391,7 +47391,7 @@ Senior Mobile Developer
 - Развертывал у себя сервер через docker-compose [[D]]
 - Работал над отправкой и получением данных из Nakama server [[D]]
 - Исправлял ошибки на клиенте и добавлял новый функционал [[D]]
-Стэк: Unity, NakamaServer, docker, docker-compose" [[D]]
+Стэк: Unity, NakamaServer, docker, docker-compose" [[D]] [[SL]]
 -----------
 "9784, 23329, 62164"
 Разработчик приложений (Средний) • Программист-разработчик
@@ -47400,7 +47400,7 @@ Senior Mobile Developer
 - Работал над исправлением багов (воспроизводил баг, находил причину, разбирался в работе приложения, фиксил баг) [[D]]
 - Правил дизайн приложения по макетам из Figma [[D]]
 - Участвовал в разработке фич (создавал новый функционал учитывая архитектурные особенности, работал с анимациями, отправкой и принятием данных с сервера, добавлял отправку статистики, подготавливал алгоритмы для A/B тестов) [[D]]
-Стэк: Unity, работал с кастомными решениями в проекте, CI/CD" [[D]]
+Стэк: Unity, работал с кастомными решениями в проекте, CI/CD" [[D]] [[SL]]
 -----------
 "9785, 23329, "
 Разработчик приложений (Младший) • Программист
@@ -49612,9 +49612,9 @@ github.com/tire26
 1. Лабораторная работа:Реализовал структуры данных: связанный список, массив и хэш-мапу в соответствии с java codestyle.
 2. Курсовые работы: [[EDU]]
 - Командой (5 человек) разработали приложение ""Календарь"" (использовали hostedredmine, работали по методологии scrum). [[D]] [[MTH]] [[PL]]
-Стэк: java, javaFX, postgreSQL. [[D]]
+Стэк: java, javaFX, postgreSQL. [[D]] [[SL]]
 - Самостоятельно разработал клиент-серверное приложение: информационная система предназначена для автоматизации сбора, использования и хранения информации о процессе обучения студентов. [[D]]
-Стэк: java, spring core, spring mvc, spring web, spring jpa.
+Стэк: java, spring core, spring mvc, spring web, spring jpa. [[SL]]
 3. Участие в хакатонах: [[D]] [[CONF]]
 - Хакатон ""Лидеры цифровой трансформации: сервис расчёта инвестиций в развитие промышленного предприятия"", отвечал за backend блок. Команда 5 человек.
 Стэк: java, postgreSQL, spring WebFlux. [[SL]]
@@ -49632,7 +49632,7 @@ github.com/tire26
 На данный момент могу выделить 2 своих проекта как самых сложных:1.
 Клиент-серверное приложение по управлению информацией в ВУЗе. [[P]]Информационная система предназначена для автоматизации сбора, использования и хранения информации о процессе обучения студентов. [[P]]Стэк: Java,Hibernate, PostgreSQL, JavaFXСсылка на github: https://github.com/tire26/IS_Students2.Написал web-приложение на MVC архитектуре. [[LINK]] [[PURL]]
 Система схожа по функционалу и решаемым задачам на предыдущий проект.
-Стэк: java, spring core, spring mvc, spring web, spring jpa,Ссылка на github: https://github.com/tire26/StudentDatabaseMVCСсылка на github:https://github.com/tire26" [[MIS]] [[LINK]] [[PURL]]
+Стэк: java, spring core, spring mvc, spring web, spring jpa,Ссылка на github: https://github.com/tire26/StudentDatabaseMVCСсылка на github:https://github.com/tire26" [[MIS]] [[LINK]] [[PURL]] [[SL]]
 -----------
 "7671, 26567, "
 Программист-стажёр
@@ -49641,10 +49641,10 @@ github.com/tire26
 1. Внутренний онлайн телефонный справочник.
 Проект состоит из серверной и клиентской частей.
 Серверная часть реализована на REST архитектуре. Также сервер имеет интеграцию с Р7 Хранилище. Информация автоматически считывается из хранилища каждый день.
-Стэк: java, spring boot, postgreSQL, javascript, html, css, jQuery, ajax, apache tomcat server. [[D]]
+Стэк: java, spring boot, postgreSQL, javascript, html, css, jQuery, ajax, apache tomcat server. [[D]] [[SL]]
 2. Программа по отображению интерактивной карты.
 Скрипт обрабатывает информацию, полученную с автоматического REST сервера 1С Предприятие.
-Стэк: javascript, html, css, jQuery, ajax. [[D]]"
+Стэк: javascript, html, css, jQuery, ajax. [[D]] [[SL]]"
 ===========
 "5244, 26636, 265"
 Менеджер проекта (Средний) • IT Project Manager
@@ -50592,7 +50592,7 @@ Carbon [[S]]
 - Внедрила элементы геймификации для мотивации сотрудников и повышения их вовлеченности [[S]] [[ACH]]
 в использование портала, используя технологию SSE для передачи данных с сервера на клиент в реальном времени [[S]]
 
-Стэк: Angular, IBM Carbon components, Typescript, RxJs, HTML5, CSS, Git, Docker" [[S]]
+Стэк: Angular, IBM Carbon components, Typescript, RxJs, HTML5, CSS, Git, Docker" [[S]] [[SL]]
 -----------
 "3954, 28353, 34708"
 HTML-верстальщик (Средний) • Frontend-разработчик
@@ -50603,7 +50603,7 @@ WordPress и других
 для платформ
 - Оптимизировала серверную и клиентскую части сайтов и веб-приложений [[D]]
 
-Стэк: JQuery, JavaScript, HTML5, SASS, Bootstrap, ZURB Foundation, Gulp"
+Стэк: JQuery, JavaScript, HTML5, SASS, Bootstrap, ZURB Foundation, Gulp [[SL]]"
 ===========
 "9818, 28371, "
 Технический директор (Ведущий) • Глава разработки (Head of Development)
@@ -57948,7 +57948,7 @@ Tech Lead
 Ведущий разработчик
 Май 2017 — Ноябрь 2017  (7 месяцев)
 "Доведена до этапа внедрения CRM провайдера услуг посредника между производителями мобильных устройств и их запчастей и сервисными центрами, производящими гарантийный ремонт. ( http://4warranty.ru ) [[PURL]]
-Стэк: Yii2, bootstrap.
+Стэк: Yii2, bootstrap. [[SL]]
 Реализовано:
 биллинглогированиеинтеграция внешних APIподсистема отчетов"
 -----------
@@ -58186,7 +58186,7 @@ Backend Developer
 Ноябрь 2020 — Ноябрь 2022  (2 года и 1 месяц)
 "Система управления инцидентами на сетях ПАО Ростелеком. [[P]] [[S]]
 Обязанности: исправление багов, добавление новой функциональности, рефакторинг существующего кода, интеграции с внешними системами. [[S]]
-Стэк технологий: SpringBoot, java8, kotlin, camunda, liquibase, gradle, postgresql, linux, rabbitmq, hibernate, jpa, junit, git, solr." [[S]]
+Стэк технологий: SpringBoot, java8, kotlin, camunda, liquibase, gradle, postgresql, linux, rabbitmq, hibernate, jpa, junit, git, solr." [[S]] [[SL]]
 -----------
 "10129, 44450, "
 Бэкенд разработчик • Java Developer
@@ -59996,7 +59996,7 @@ https://www.afisha.ru/rests/restaurants_mediakit.pdf"
 Фронтенд разработчик • Frontend developer
 Январь 2020 — Июнь 2020  (6 месяцев)
 "Разрабатывал BFF & Frontend для системы — https://parity.com/ [[PURL]]
-Используемый стек: Node, Typescript, React, Mobx"
+Используемый стек: Node, Typescript, React, Mobx [[SL]]"
 -----------
 "1158, 47310, 163254"
 Web master
@@ -70148,7 +70148,7 @@ ________________________________________________________________________________
 Тестирования нативного мобильного приложения для IOS и Android. [[D]]
 Разработка тестовой стратегии. [[D]]
 Деплой тестовых сборок на стенды.
-Стэк: Jira, Testrail, Postman, SQL, Confluence, GitLab, Android Studio и Xcode."
+Стэк: Jira, Testrail, Postman, SQL, Confluence, GitLab, Android Studio и Xcode. [[SL]]"
 ===========
 "5796, 79719, 26751"
 Junior Frontend developer
@@ -76584,13 +76584,13 @@ O.N.E. (Спортивное питание от ведущих атлетов �
 Разработал архитектуру внутреннего бота на основе Slack API для нужд компании. Реализовал механизм нотификации сотрудников о важных событиях, учитывая при этом таймзону в которой находится сотрудник. В работе использовал Redis, Celery. Также реализовал функциональность подписок на различные виды событий. [[M]]
 Проект №2
 Участвовал в разработке SDK для Electronic Laboratory Notebook.Position: Middle Python developer
-Стэк: Python, Pydantic, PyTest, Pandas, Mypy
+Стэк: Python, Pydantic, PyTest, Pandas, Mypy [[SL]]
 Интегрировал взаимодействие со сторонней системой - через открытый API. Вся функциональность была построена на типах.
 Реализовал генерацию html-отчетов сущностей системы.
 Настроил логирование в библиотеке.
 Занимался архитектурой новых сущностей, покрывал их тестами используя при этом pytest, mock.
 Проект №3Разработка системы бэкапа для Electronic Laboratory Notebook заказчика.Position: Middle Python developer [[PDS]]
-Стэк: Python,FastAPI,asyncio, AWS, AWS S3, Apache AirFlow, Pydantic, PyTest, Pandas, Mypy
+Стэк: Python,FastAPI,asyncio, AWS, AWS S3, Apache AirFlow, Pydantic, PyTest, Pandas, Mypy [[SL]]
 Отвечал за архитектуру сущностей и логику их взаимодействия при бэкапе системы.
 Участвовал в реализации функциональности восстановления системы из бэкапа."
 ===========
@@ -77711,7 +77711,7 @@ Motion designer
 "2179, 114182, "
 Бэкенд разработчик (Ведущий) • Lead back-end Node js developer
 Январь 2023 — По настоящее время  (3 года)
-"Стэк: Node js, PostgreSQL, Nest js, Prisma js, typescript, docker-compose, docker, RabbitMQ S3-AWS, Grafana, Prometeus, Gitlab CI/CD, Jest, Pytest [[S]]
+"Стэк: Node js, PostgreSQL, Nest js, Prisma js, typescript, docker-compose, docker, RabbitMQ S3-AWS, Grafana, Prometeus, Gitlab CI/CD, Jest, Pytest [[S]] [[SL]]
 Проект по бронированию туров. [[P]] [[S]] [[PW]]
 Обязанности: [[S]]
 - Проектирование и разработка высоконагруженных микросервисов и базы данных с нуля. [[S]] [[PW]]
@@ -77733,7 +77733,7 @@ Motion designer
 "2180, 114182, "
 Бэкенд разработчик (Ведущий) • Ведущий разработчик node.js
 Сентябрь 2023 — Сентябрь 2024  (1 год и 1 месяц)
-"Стэк: javascript, postgresql, Linux, express, nest.js, telegraf, SoftEther, puppeteer.js, Gitlab CI/CD, pytest, grpc. [[S]]
+"Стэк: javascript, postgresql, Linux, express, nest.js, telegraf, SoftEther, puppeteer.js, Gitlab CI/CD, pytest, grpc. [[S]] [[SL]]
 Обязанности: [[S]]
 - Проектирование и разработка с нуля высоконагруженных микросервисов. [[S]]
 - улучшение качества и удобства поддержки кода. [[S]]
@@ -78471,19 +78471,19 @@ Android Studio"
 6) Ментаринг 2 младших разработчиков: Составление ТЗ, ревью. [[S]]
 7) Реализация микросервиса на node(express): Парсинг файла из формата .pdf в .svg. [[S]]
 2. Converter (Frontend Developer + DevOps) [[DP]] [[S]]
-Стэк: React, styled-components, moment, react-yandex-map, jointjs, react-file-drop, prettier, eslint, elkjs [[S]]
+Стэк: React, styled-components, moment, react-yandex-map, jointjs, react-file-drop, prettier, eslint, elkjs [[S]] [[SL]]
 Задачи:
 1) Разработка SPA для работы с выгрузкой/загрузкой файлов на back-end с использованием REST API. [[S]]
 2) Реализация движка на основе API Yandex Maps для отрисовки большого количества объектов на карте (~5000 объектов). [[S]]
 3) Обеспечение производительности работы сайта, для работы с большим количеством данных. [[S]]
 4) Разработка всего проекта от нуля и до сдачи. [[S]]
 3. NFT-project (Front-end Developer + PM, HR) [[DP]] [[PL]] [[S]]
-Стэк: React, Redux, moment, styled-components, Antd, web3, highcharts, eslint, prettier, editorconfig [[S]]
+Стэк: React, Redux, moment, styled-components, Antd, web3, highcharts, eslint, prettier, editorconfig [[S]] [[SL]]
 Задачи:
 1) Верстка SPA-визитной карточки проекта с нуля и до сдачи заказчику. [[S]]
 2) Координирование 2-мя аутсорс командами для внедрения продукта на рынок. [[S]]
 4. Crypto-exchange (React Front-end) [[S]]
-Стэк: ramda, React, Redux, redux-saga, redux-saga-routines, styled-components, highcharts. antd, qs, prop-types, swiper, docker, docker-compose [[S]]
+Стэк: ramda, React, Redux, redux-saga, redux-saga-routines, styled-components, highcharts. antd, qs, prop-types, swiper, docker, docker-compose [[S]] [[SL]]
 Задачи:
 1) Разработка дополнительного функционала приложения. [[D]] [[S]]
 2) Рефакторинг кода. [[D]] [[S]]
@@ -78494,7 +78494,7 @@ Android Studio"
 React Frontend
 Май 2021 — Август 2021  (4 месяца)
 "1. Service-desk (React junior developer)
-Стэк: React, Reduxjs/toolkit, styled-components, websocket
+Стэк: React, Reduxjs/toolkit, styled-components, websocket [[SL]]
 Задачи:
 1) Инициализация проекта с нуля (настройка окружения, построение архитектуры) [[D]]
 2) Реализация онлайн-чата с помощью websocket [[D]]
@@ -78510,7 +78510,7 @@ Trainee / Junior Frontend
 3) Освоить технологию websocket. [[S]]
 Стек: Javascipt, html, css [[S]] [[SL]]
 2. SpringTaskManager (junior Front-end). [[S]]
-Стэк: javascript, html, css, anychart [[S]]
+Стэк: javascript, html, css, anychart [[S]] [[SL]]
 Задачи: [[S]]
 1) Написание 4 экранов приложения с нуля. [[S]]
 2) Реализация диаграммы ганта. [[S]]
@@ -82163,7 +82163,7 @@ Vue/Nuxt, SSR, Laravel, PHP, CSS3 HTML5, ES5/ES6, Bootstrap, SCSS/LESS, MacOS, L
 "Разработка чат-бота для претензионных заявок клиентов (Telegram)
 Планирование и ведение графика задач [[D]]
 Менторство бэкенд разработчика [[MENT]]
-Стэк: Python, Alembic, FastAPI, Redis, Postgres, S3, Jinja2"
+Стэк: Python, Alembic, FastAPI, Redis, Postgres, S3, Jinja2 [[SL]]"
 -----------
 "1792, 124427, "
 DevOps-инженер (Младший) • Инженер
@@ -86409,13 +86409,13 @@ Customer Service
 Работа со сторонними библиотекам и плагинами
 Посадка сайтов на 1с битрикс
 Поддержка сайтов [[D]]
-Стэк: HTML5, CSS3, для работы с CSS использовал препроцессор SASS - диалект SCSS, JavaScript. В разработке применял методологию БЭМ, для сборки проекта использовал сборщик Gulp."
+Стэк: HTML5, CSS3, для работы с CSS использовал препроцессор SASS - диалект SCSS, JavaScript. В разработке применял методологию БЭМ, для сборки проекта использовал сборщик Gulp. [[SL]]"
 -----------
 "6974, 124592, "
 Fronted-разработчик
 Февраль 2022 — Октябрь 2022  (9 месяцев)
 "Разрабатывал Frontend для сайтов по макетам Figmahttps://romandodenko.github.io/hosting-site/iskywenie/https://lavka-oligarha.ru/https://romandodenko.github.io/hosting-site/grevs/https://romandodenko.github.io/hosting-site/akb/https://romandodenko.github.io/hosting-site/ohta/Остальные проекты в github [[PURL]]
-Стэк: HTML5, CSS3, для работы с CSS использовал препроцессор SASS - диалект SCSS, JavaScript. В разработке применял методологию БЭМ, для сборки проекта использовал сборщик Gulp."
+Стэк: HTML5, CSS3, для работы с CSS использовал препроцессор SASS - диалект SCSS, JavaScript. В разработке применял методологию БЭМ, для сборки проекта использовал сборщик Gulp. [[SL]]"
 -----------
 "6975, 124592, "
 Фронтенд разработчик • Frontend-разработчик
@@ -87420,7 +87420,7 @@ SEO оптимизация сайтов (линкбилдинг, доработ�
 Фронтенд разработчик (Ведущий) • Ведущий специалист по фронтенд разработке
 Июль 2023 — По настоящее время  (2 года и 6 месяцев)
 "Работаю в команде над аналогом терминала Bloomberg. Приложение пишется используя современные подходы к разработке.
-Стек:React
+Стек:React [[SL]]
 Typescript
 Storybook
 NX monorepo
@@ -87719,7 +87719,7 @@ Frontend-разработчик
 "Командный проект . Идея проекта заключается в
 том чтобы сделать приложение для облегчения поиска сотрудничиства между фотографами и моделями а так же поиск для коммерческих проектов как для простого пользователя так и для профессионала [[P]] [[PW]]
 
-Стэк: React, React Hook Form, React Router
+Стэк: React, React Hook Form, React Router [[SL]]
 Dom, JavaScript, Redux Toolkit,
 
 Рабочие задачи:
@@ -93887,7 +93887,7 @@ Senior-/Middle+ backend-разработчик
 
 Интеграция с платежными системами (Yookassa, Robokassa), подключение Manticore Search. [[D]] [[1]]
 
-Стэк: PHP 8 (Symfony 7, Laravel 11/12, Livewire 3, Filament 3), MySQL, PostgreSQL, MongoDB, Docker, Manticore Search, Gitlab CI/CD, OpenAPI/Swagger, Git" [[T]] [[1]]
+Стэк: PHP 8 (Symfony 7, Laravel 11/12, Livewire 3, Filament 3), MySQL, PostgreSQL, MongoDB, Docker, Manticore Search, Gitlab CI/CD, OpenAPI/Swagger, Git" [[T]] [[1]] [[SL]]
 -----------
 "4091, 125890, "
 от backend-разработчика до CTO
@@ -93903,7 +93903,7 @@ Senior-/Middle+ backend-разработчик
 
 Избавился от нативного ПО для локальной разработки и полностью перешел на Docker. Основным результатом работы в фонде стала работа в команде, работа с партнерами; до этого была только “соло”-разработка. За время работы с командой удалось разбить монолит с большим техдолгом на микросервисы, некоторые из которых были разработаны непосредственно мной. [[DP]] [[RES]]
 
-Стэк: PHP7/8 (Laravel 8/9, Livewire 2), RabbitMQ, MySQL, Docker, Bootstrap, Gitlab CI/CD" [[T]]
+Стэк: PHP7/8 (Laravel 8/9, Livewire 2), RabbitMQ, MySQL, Docker, Bootstrap, Gitlab CI/CD" [[T]] [[SL]]
 -----------
 "4092, 125890, "
 Fullstack-разработчик
@@ -93933,7 +93933,7 @@ Fullstack-разработчик
 
 Первый коммерческий проект, за несколько лет развился с одностраничника до большого портала с форумом и личным кабинетом игрока. [[P]]
 
-Стэк: PHP 5, MySQL 5, Bootstrap 3, JQuery"
+Стэк: PHP 5, MySQL 5, Bootstrap 3, JQuery [[SL]]"
 ===========
 "3444, 125895, 35486"
 Разработчик баз данных (Ведущий) • Главный разработчик
@@ -94648,7 +94648,7 @@ Maintainer (Ведущий) •
 Октябрь 2019 — Март 2021  (1 год и 6 месяцев)
 "Проекты над которым работал:
 - Приложение для геймификации саморазвития
-Используемый стек: Python3, Django, PostgreSQL, UnitTest, HTML, CSS, JS, CloudFire, Heroku.
+Используемый стек: Python3, Django, PostgreSQL, UnitTest, HTML, CSS, JS, CloudFire, Heroku. [[SL]]
 Обязанности:
 - Разработка back-end на Django. [[D]]
 - Управление командой разработки(back-end, front-edn, design) из 15 человек. [[D]] [[DM]]
@@ -95578,7 +95578,7 @@ Sysvinit.
 Разработчик мобильных приложений (Старший) • Главный инженер по разработке
 Февраль 2024 — По настоящее время  (1 год и 11 месяцев)
 "Участвовал в разработке мессенджера. В команде было 10 андроид-разработчиков. Развивал, рефакторил экран сообщение и добавлял в него функционал (статусы, реакции, сохранение в БД и т.д.). [[DP]]
-Стэк: Kotlin, Coroutines, Decompose, Flow, WebSockets, Hilt, Retrofit 2, ExoPlayer, Room
+Стэк: Kotlin, Coroutines, Decompose, Flow, WebSockets, Hilt, Retrofit 2, ExoPlayer, Room [[SL]]
 Архитектура: BLoC/MVVM"
 -----------
 "8513, 125950, "
@@ -95592,7 +95592,7 @@ Sysvinit.
 - общие задачи: написание юнит-тестов, исправление багов, корректировка технического задания с продуктовыми менеджерами и аналитиками; [[D]]
 - оптимизация времени сборки проекта (выключение некоторых флагов gradle, удаление неиспользуемых ресурсов и файлов, ускорило сборку на 2%); [[M]]
 - ликвидация технического долга: миграция асинхронных операций с RxJava2 на Flow+Corotines, переписывание архитектуры с UberRIBs на MVI, мигация UI с CustomView на Jetpack Compose, DI с Dagger2 на Hilt; [[D]]
-Стэк: Kotlin, Compose, Flow/RxJava2, Hilt, Coroutines, Room, Kaspresso, WorkManager;
+Стэк: Kotlin, Compose, Flow/RxJava2, Hilt, Coroutines, Room, Kaspresso, WorkManager; [[SL]]
 Архитектура: Uber RIBs, переписывается на MVI + Jetpack Compose;
 Причина ухода: решил отдохнуть от интенсивных задач и напряженной работы и развиваться вверх [[INT]] [[LEAVE]]"
 ===========
@@ -97551,12 +97551,12 @@ Curbside Pickup предназначался для сортировщиков �
 - Получение уведомления об изменения статуса товаров (использовали [[S]] [[D]]
 PusherSwift для работы с пушами) [[S]]
 - В дизайне проекта использовали компоненты в стиле Material Design, для их реализации юзали MaterialComponents библиотеку. [[S]] [[D]]
-Стэк: PusherSwift, MVVM, MaterialComponents [[S]]
+Стэк: PusherSwift, MVVM, MaterialComponents [[S]] [[SL]]
 
 2. Sorter модуль. Схожий функционал с Curbside Pickup но используемый в основном проекте как модуль (подключали модули через GitSubmodule). [[S]]
 - Разработка переиспользуемых UI компонентов [[S]] [[D]]
 - Хранение и работа с данными в локальной БД (использовали CoreData) [[S]] [[D]]
-Стэк: MVVM, CoreData, Regex" [[S]]
+Стэк: MVVM, CoreData, Regex" [[S]] [[SL]]
 -----------
 "37180, 126636, "
 Разработчик приложений (Ведущий) • Старший iOS разработчик
@@ -97569,7 +97569,7 @@ PusherSwift для работы с пушами) [[S]]
 - Внедрил YooMoney SDK для возможности доната не покидая приложения (возможность оплаты с помощью банковской карты и ApplePay) [[D]]
 ... и работа над другими разными фичами, которые поступали от product менеджера.
 
-Стэк: MVVM-C, RxSwift, SnapKit, GRDB, SwiftGen, YooMoney"
+Стэк: MVVM-C, RxSwift, SnapKit, GRDB, SwiftGen, YooMoney [[SL]]"
 -----------
 "37181, 126636, 61816"
 Разработчик мобильных приложений (Младший) • iOS developer
@@ -97598,14 +97598,14 @@ PusherSwift для работы с пушами) [[S]]
 - Сложная верстка схем посадочных мест разных видов самолетов. Для этой цели использовали UICollectionView вместе с composition layout. [[S]] [[D]] [[PW]]
 
 Получил хороший опыт в плане общения с заказчиками, планирования и обсуждения задач [[S]]
-Стэк: Socket.IO, SwiftMessages, SnapKit, RxSwift [[S]]
+Стэк: Socket.IO, SwiftMessages, SnapKit, RxSwift [[S]] [[SL]]
 
 2. Shrott - клиент для металлургической компании. Приложения предназначалась для клиентов компании, с личным кабинетом, c историей сдачи лома, с бонусами. [[S]]
 Из работы можно выделить: [[S]]
 - личный кабинет со всей историей и бонусами [[S]] [[D]] [[PW]]
 - отображения на карте пункты приема метала, при выборе пункта с карты отображалась дополнительная информация. [[S]] [[D]] [[PW]]
 - карточка в личном кабинете, который сканируется с приложения при сдачи лома. [[S]] [[D]] [[PW]]
-Стэк: MVVM, YandexMapKit, XCoordinator/RxSwift, Firebase [[S]]
+Стэк: MVVM, YandexMapKit, XCoordinator/RxSwift, Firebase [[S]] [[SL]]
 
 3. Добро маркет - приложения для возможности покупать продукты онлайн с доставкой не выходя из дома. [[S]]
 Основной функционал: [[S]]
@@ -97614,16 +97614,16 @@ PusherSwift для работы с пушами) [[S]]
 - Возможность сканировать продукт и поиска в магазине [[S]] [[D]] [[PW]]
 - Онлайн оплата товаров с помощью YooMoney SDK (с помощью карты и ApplePay) [[S]] [[D]] [[PW]]
 - Профиль с личными данными пользователя для доставки продуктов [[S]] [[D]] [[PW]]
-Стэк: YooMoney SDK, Swinject, SnapKit, Firebase/RemoteConfig, SwiftGen [[S]]
+Стэк: YooMoney SDK, Swinject, SnapKit, Firebase/RemoteConfig, SwiftGen [[S]] [[SL]]
 
 4. Водительское Такси 05 - клиент для водителей сервиса Такси 05. [[S]]
 Сложный и интересный проект с использованием протокола SwiftProtobuf для обмена данными, с построением маршрута, с отображением загруженности дороги и с получением пушей. [[S]]
-Стэк: SwiftProtobuf, GoogleMaps, Firebase, MVVM+RxSwift [[S]]
+Стэк: SwiftProtobuf, GoogleMaps, Firebase, MVVM+RxSwift [[S]] [[SL]]
   5. Apatris.io - участвовал в разработке крипто-кошелька. Подключился к проекту в процессе разработки. Работа велась в команде из двух iOS'ков, я отвечал за UI-верстку, старший разработчик отвечал за KMM. Так же упоминается в статье. [[S]]
-Стэк: Стэк: KMM, MVC, R.swift, Alamofire, Locksmith, Realm [[S]]
+Стэк: Стэк: KMM, MVC, R.swift, Alamofire, Locksmith, Realm [[S]] [[SL]]
 
 6. Haraba - работал в команде Хараба с Июля по Декабрь 2021-го года. Занимался реализацией новых фичей и доработкой/исправлением старых. [[S]]
-Стэк: MVP, RxSwfit, Kingfisher, PanModal, Macaw" [[S]]
+Стэк: MVP, RxSwfit, Kingfisher, PanModal, Macaw" [[S]] [[SL]]
 ===========
 "18475, 126665, 25136"
 Фулстек разработчик (Ведущий) • Senior Javascript Developer
@@ -98419,19 +98419,19 @@ Lead Front-End разработчик
 6) Ментаринг 2 младших разработчиков: Составление ТЗ, ревью. [[S]]
 7) Реализация микросервиса на node(express): Парсинг файла из формата .pdf в .svg. [[S]]
 2. Converter (Frontend Developer + DevOps) [[DP]] [[S]]
-Стэк: React, styled-components, moment, react-yandex-map, jointjs, react-file-drop, prettier, eslint, elkjs [[S]]
+Стэк: React, styled-components, moment, react-yandex-map, jointjs, react-file-drop, prettier, eslint, elkjs [[S]] [[SL]]
 Задачи:
 1) Разработка SPA для работы с выгрузкой/загрузкой файлов на back-end с использованием REST API. [[S]]
 2) Реализация движка на основе API Yandex Maps для отрисовки большого количества объектов на карте (~5000 объектов). [[S]]
 3) Обеспечение производительности работы сайта, для работы с большим количеством данных. [[S]]
 4) Разработка всего проекта от нуля и до сдачи. [[S]]
 3. NFT-project (Front-end Developer + PM, HR) [[DP]] [[S]]
-Стэк: React, Redux, moment, styled-components, Antd, web3, highcharts, eslint, prettier, editorconfig [[S]]
+Стэк: React, Redux, moment, styled-components, Antd, web3, highcharts, eslint, prettier, editorconfig [[S]] [[SL]]
 Задачи:
 1) Верстка SPA-визитной карточки проекта с нуля и до сдачи заказчику. [[S]]
 2) Координирование 2-мя аутсорс командами для внедрения продукта на рынок. [[S]]
 4. Crypto-exchange (React Front-end) [[S]]
-Стэк: ramda, React, Redux, redux-saga, redux-saga-routines, styled-components, highcharts. antd, qs, prop-types, swiper, docker, docker-compose [[S]]
+Стэк: ramda, React, Redux, redux-saga, redux-saga-routines, styled-components, highcharts. antd, qs, prop-types, swiper, docker, docker-compose [[S]] [[SL]]
 Задачи:
 1) Разработка дополнительного функционала приложения. [[D]] [[S]]
 2) Рефакторинг кода. [[D]] [[S]]
@@ -98442,7 +98442,7 @@ Lead Front-End разработчик
 React Frontend
 Май 2021 — Август 2021  (4 месяца)
 "1. Service-desk (React junior developer)
-Стэк: React, Reduxjs/toolkit, styled-components, websocket
+Стэк: React, Reduxjs/toolkit, styled-components, websocket [[SL]]
 Задачи:
 1) Инициализация проекта с нуля (настройка окружения, построение архитектуры) [[D]]
 2) Реализация онлайн-чата с помощью websocket [[D]]
@@ -98458,7 +98458,7 @@ Trainee / Junior Frontend
 3) Освоить технологию websocket. [[S]]
 Стек: Javascipt, html, css [[S]] [[SL]]
 2. SpringTaskManager (junior Front-end). [[S]]
-Стэк: javascript, html, css, anychart [[S]]
+Стэк: javascript, html, css, anychart [[S]] [[SL]]
 Задачи: [[S]]
 1) Написание 4 экранов приложения с нуля. [[S]]
 2) Реализация диаграммы ганта. [[S]]
@@ -98770,7 +98770,7 @@ Junior frontend developer
 Junior frontend developer -> Middle frontend developer
 Август 2019 — Февраль 2021  (1 год и 7 месяцев)
 "Работал с большим количеством проектов, занимаясь как рефакторингом кода, так и разработкой нового функционала.
-Стэк технологий: Vue.js/Vuex/Vue-route.
+Стэк технологий: Vue.js/Vuex/Vue-route. [[SL]]
 Проекты, в разработке которых я принимал участие:
 GTRS (https://gtrsinspect.com/) Разработка нового функционала проекта, работа с большим количеством форм и их валидацией при помощи VeeValidate, логика взаимодействия пользователей с разными уровнями доступа/разным функционалом. Большое количество рефакторинга старого кода. Стэк: Vue.js/Vuex/Vue-router/VeeValidate/axios.NXTTРабота с картой Leaflet, мелкие задачи по исправлению различных багов, доработка функционала, рефакторинг. Написание логики повторной авторизации. Стэк: Vue.js/Vuex/Vue-router/Leaflet/axios.ОАК (платформа внутреннего документооборота) [[PURL]]
 Работа с формами и их валидацией при помощи VeeValidate, разработка базовых компонентов, анимации. Исправление различных багов, рефакторинг. Стэк: Vue.js/Vuex/Vue-router/VeeValidate/axios. [[D]]
@@ -102062,7 +102062,7 @@ CAD-система для проектирования конструкторс�
 • Разработал кастомную переиспользуемую таблицу с виртуализацией, прилипанием заголовков / кнопок [[D]] [[ACH]]
 • Разработал и внедрил библиотеку с графиками для команд публичной и админ части. Библиотека позволила унифицировать графики в проекте и иметь единую точку входа графиков в проект [[D]] [[ACH]]
 • Активное использование паттернов проектирования для элегантности и чистоты решений [[S]] [[MIS]]
-Стэк: React, Next, TypeScript, React Query, Jest, Css modules, React Hook Form, Echarts" [[S]]
+Стэк: React, Next, TypeScript, React Query, Jest, Css modules, React Hook Form, Echarts" [[S]] [[SL]]
 -----------
 "17860, 130940, 4950"
 Фронтенд разработчик (Средний) • Frontend developer
@@ -103281,7 +103281,7 @@ React, Redux Toolkit, Formik, Axios, CSS-modules, Antd, Верстка комп�
 5. Выведение сотрудников на проект как самостоятельных едениц [[D]]
 6. Selenium IDE (Создание автоматических веб-тестов) [[D]]
 7. Vanessa Automation (Автоматизация процесса тестирования по текущему проекту (НДС,Расчеты,Бизнес-процессы))
-СТЭК:1C-CRM, 1C-ERPVanessa AutomationpgSQL
+СТЭК:1C-CRM, 1C-ERPVanessa AutomationpgSQL [[SL]]
 C# [[D]]"
 -----------
 "35112, 131864, "
@@ -104956,7 +104956,7 @@ Performance-специалист, контент-маркетолог, CRM-ма�
 Октябрь 2019 — Март 2021  (1 год и 6 месяцев)
 "Проекты над которым работал:
 - Приложение для геймификации саморазвития
-Используемый стек: Python3, Django, PostgreSQL, UnitTest, HTML, CSS, JS, CloudFire, Heroku.
+Используемый стек: Python3, Django, PostgreSQL, UnitTest, HTML, CSS, JS, CloudFire, Heroku. [[SL]]
 Обязанности:
 - Разработка back-end на Django. [[D]]
 - Управление командой разработки(back-end, front-edn, design) из 15 человек. [[D]] [[DM]]
@@ -105001,7 +105001,7 @@ Jenkins [[SL]]
 "31949, 134390, 28735"
 Инженер по автоматизации тестирования • QA Automation Engineer
 Октябрь 2020 — Июнь 2021  (9 месяцев)
-Технологии:Kotlin + JUnit5 + Selenide
+Технологии:Kotlin + JUnit5 + Selenide [[SL]]
 Docker
 Jenkins
 OpenCVОбязанности:Разработка тестового фреймворка [[SL]]
@@ -105284,7 +105284,7 @@ Senior-/Middle+ backend-разработчик
 
 Интеграция с платежными системами (Yookassa, Robokassa), подключение Manticore Search.
 
-Стэк: PHP 8 (Symfony 7, Laravel 11/12, Livewire 3, Filament 3), MySQL, PostgreSQL, MongoDB, Docker, Manticore Search, Gitlab CI/CD, OpenAPI/Swagger, Git" [[T]]
+Стэк: PHP 8 (Symfony 7, Laravel 11/12, Livewire 3, Filament 3), MySQL, PostgreSQL, MongoDB, Docker, Manticore Search, Gitlab CI/CD, OpenAPI/Swagger, Git" [[T]] [[SL]]
 -----------
 "25306, 134679, "
 от backend-разработчика до CTO
@@ -105300,7 +105300,7 @@ Senior-/Middle+ backend-разработчик
 
 Избавился от нативного ПО для локальной разработки и полностью перешел на Docker. Основным результатом работы в фонде стала работа в команде, работа с партнерами; до этого была только “соло”-разработка. За время работы с командой удалось разбить монолит с большим техдолгом на микросервисы, некоторые из которых были разработаны непосредственно мной. [[DP]]
 
-Стэк: PHP7/8 (Laravel 8/9, Livewire 2), RabbitMQ, MySQL, Docker, Bootstrap, Gitlab CI/CD" [[T]]
+Стэк: PHP7/8 (Laravel 8/9, Livewire 2), RabbitMQ, MySQL, Docker, Bootstrap, Gitlab CI/CD" [[T]] [[SL]]
 -----------
 "25307, 134679, "
 Fullstack-разработчик
@@ -105330,7 +105330,7 @@ Fullstack-разработчик
 
 Первый коммерческий проект, за несколько лет развился с одностраничника до большого портала с форумом и личным кабинетом игрока.
 
-Стэк: PHP 5, MySQL 5, Bootstrap 3, JQuery"
+Стэк: PHP 5, MySQL 5, Bootstrap 3, JQuery [[SL]]"
 ===========
 "32301, 134689, 34706"
 Бэкенд разработчик (Старший) • Инженер-программист
@@ -105721,7 +105721,7 @@ Developer
 Роль: Product Owner Метрики: Снижение ошибок в отчётах на 100%. [[P]]Инструменты и технологии
 Аналитика: SQL (PostgreSQL), Power BI.
 Управление: Trello, Jira, Confluence, Miro (для CJM).
-Стэк: Микросервисная архитектура, Разработан в виде SaaS сервиса со своей админкой. Docker, Git, C#, Лифлет, web/GeoServer, PostgreSQL." [[M]] [[MIS]]
+Стэк: Микросервисная архитектура, Разработан в виде SaaS сервиса со своей админкой. Docker, Git, C#, Лифлет, web/GeoServer, PostgreSQL." [[M]] [[MIS]] [[SL]]
 -----------
 "32966, 134953, "
 Директор проекта (Ведущий) • Product owner
@@ -106974,7 +106974,7 @@ Frontend-разработчик
 "Командный проект . Идея проекта заключается в
 том чтобы сделать приложение для облегчения поиска сотрудничиства между фотографами и моделями а так же поиск для коммерческих проектов как для простого пользователя так и для профессионала
 
-Стэк: React, React Hook Form, React Router
+Стэк: React, React Hook Form, React Router [[SL]]
 Dom, JavaScript, Redux Toolkit,
 
 Рабочие задачи:
@@ -109938,7 +109938,7 @@ Data Scientist
 "14208, 138728, 47"
 Data Analyst
 Июль 2023 — Ноябрь 2024  (1 год и 5 месяцев)
-"Используемый стек: Redash, Clickhouse, AirFlow, Python 3, Pandas, Sklearn, Matplotlib, Re, Nltk, Git, Jira, Confluence
+"Используемый стек: Redash, Clickhouse, AirFlow, Python 3, Pandas, Sklearn, Matplotlib, Re, Nltk, Git, Jira, Confluence [[SL]]
 
 Провел контентный анализ статей методами ML. Это позволило классифицировать статьи, выделять ключевые слова и определять тональность текста из большого объема данных. Таким образом, мы смогли точно определить категорию статьи и проводить маркетинговые исследования в медиа-проектах. [[MIS]]
 
@@ -109949,7 +109949,7 @@ Data Analyst
 "14209, 138728, "
 Data Scientist
 Январь 2023 — Июнь 2023  (6 месяцев)
-"Используемый стек: Python 3, Pandas, Sklearn, Matplotlib, Re, Nltk, Catboost
+"Используемый стек: Python 3, Pandas, Sklearn, Matplotlib, Re, Nltk, Catboost [[SL]]
 
 Я создал систему классификации тональности текстов (NLP) на внутреннем портале банка. Это помогло уменьшить токсичное общения между коллегами и в случае повторного нарушения, руководителю сообщалось об этом сотруднике. [[MIS]] [[P]]
 
@@ -110623,7 +110623,7 @@ ENSYS STORE Разрабатывал модули кабинета мерчан�
 Разработал сервис для эффективного/асинхронного обхода графа, рассчитанный на +50к RPSПереработал формат хранения данных в MongoDB, что привело к увеличению среднего RPS в 2.6 раз [[RES]] [[1]]
 Внедрил централизованный конфиг для multi-tenant системы с использование Vault хранилища [[1]]
 Ускорил взаимодействие с Kafka на 35% путем расширения настроек и рефакторингом корпоративного драйвера [[S]] [[M]] [[1]]
-Стэк: Golang, Python, Kafka, PostgreSQL, MongoDB, S3, Redis, Kubernetes, Microservices, Grafana" [[S]] [[1]]
+Стэк: Golang, Python, Kafka, PostgreSQL, MongoDB, S3, Redis, Kubernetes, Microservices, Grafana" [[S]] [[1]] [[SL]]
 -----------
 "34088, 139966, "
 Бэкенд разработчик (Средний) • Java-разработчик
@@ -110641,7 +110641,7 @@ ENSYS STORE Разрабатывал модули кабинета мерчан�
 Июнь 2021 — Октябрь 2021  (5 месяцев)
 "Разрабатывал desktop приложение на Python для проверки результатов методов CAE с использованием метода Монте-Карло. [[PDS]]
 Разрабатывал С++ приложение для работы с MDB при помощи Qt5 [[PDS]]
-Стэк: C++, Python, SQL, Linux"
+Стэк: C++, Python, SQL, Linux [[SL]]"
 ===========
 "27313, 139973, "
 Менеджер проекта (Старший) • Project Manager Consultant
@@ -114012,7 +114012,7 @@ UI/UX дизайнер (Младший) • UI/UX Designer
 "Frontend-разработчик (React, Angular) [[T]]
 Проект: Портал общих информационных ресурсов и открытых данных [[PH]]
 Заказчик: Евразийский экономический союз
-Стэк:Порталы по создаю сущностей: React 18, Redux Toolkit, RTK Query, TypeScript, Bootstrap, Formik, Yup, Vite, Lodash
+Стэк:Порталы по создаю сущностей: React 18, Redux Toolkit, RTK Query, TypeScript, Bootstrap, Formik, Yup, Vite, Lodash [[SL]]
 Порталы по просмотру и выгрузке сущностей: Angular 15, RxJs, Primeng, Echarts, Lodash- Декомпозировал и оценивал задачи;
 - Проводил грумминги, планирования и непосредственную разработку приложения; [[D]]
 - Реализовывал как отдельные компоненты по согласованию с заказчиком, так и полностью отдельные порталы; [[D]]
@@ -114026,7 +114026,7 @@ UI/UX дизайнер (Младший) • UI/UX Designer
 "Frontend-разработчик (React)
 Бэк: Микросервисы. [[PDS]]
 Фронт: Монорепозиторий. FSD архитектура.
-Стэк: React, WebPack, Redux, MUI, TypeScript, Socket.IO- Разрабатывал функциональные React компоненты;
+Стэк: React, WebPack, Redux, MUI, TypeScript, Socket.IO- Разрабатывал функциональные React компоненты; [[SL]]
 - Занимался стилизацией пользовательского интерфейса; [[D]]
 - Оптимизация рендеринга компонентов, запросов на сервер; [[D]]
 - Занимался версткой с использованием scss-modules по макетам из Figma; [[D]]
@@ -123965,7 +123965,7 @@ Devops инженер
 Фронтенд разработчик (Ведущий) • Ведущий специалист по фронтенд разработке
 Июль 2023 — По настоящее время  (2 года и 9 месяцев)
 "Работаю в команде над аналогом терминала Bloomberg. Приложение пишется используя современные подходы к разработке. [[1]]
-Стек:React [[1]]
+Стек:React [[1]] [[SL]]
 Typescript [[1]]
 Storybook [[1]]
 NX monorepo [[1]]
@@ -124989,18 +124989,18 @@ Cтек: Nest js, docker, TypeORM, github, docker-compose2) Amir blog - Фулс
 Оптимизировал и дополнил REST API для SPA на React и мобильных клиентов, снизив время отклика на 37% и обеспечив устойчивую работу при 2000+ пользователях.
 Настроил CI/CD-процессы на Docker + GitLab CI, сократив время деплоя с 15 до 4 минут. [[M]]
 Оптимизировал SQL-запросы в PostgreSQL, ускорив выполнение на 25.6%, расширил тестовый охват на 47+ юнит- и интеграционных тестов, повысив стабильность кода. [[S]] [[M]]
-Стэк: Python, Django, DRF, PostgreSQL, Docker, GitLab CI, Twilio, Fanout, SSE/WebSockets, Nginx, S3 [[S]]
+Стэк: Python, Django, DRF, PostgreSQL, Docker, GitLab CI, Twilio, Fanout, SSE/WebSockets, Nginx, S3 [[S]] [[SL]]
 Сервис бронирования [[S]]
 Спроектировал и реализовал API бронирования с прицелом на масштабируемость.
 Внедрил асинхронную обработку для высоконагруженных сценариев, повысив пропускную способность на 40%. [[M]]
 Достиг покрытия тестами в 85% с помощью Pytest, снизив количество багов на 18%. [[M]]
 Интегрировал мониторинг через Prometheus и Grafana, что позволило сократить время отклика на 25.6% и снизить количество ошибок на 15%. [[S]] [[M]]
-Стэк: Python, FastAPI, Pydantic, SQLAlchemy, Postgres, Redis, Celery, Grafana, Prometheus, Docker [[S]]
+Стэк: Python, FastAPI, Pydantic, SQLAlchemy, Postgres, Redis, Celery, Grafana, Prometheus, Docker [[S]] [[SL]]
 LMS-платформа [[S]]
 Проектировал масштабируемую схему БД и бизнес-логику, увеличив гибкость и производительность системы.
 Повысил покрытие тестами до 90.6%, что снизило количество инцидентов на проде на 22%. [[M]]
 Оптимизировал CI через GitHub, внедрил pre-commit-хуки и автотесты Django, устранив узкие места QA на 35%. [[S]] [[M]]
-Стэк: Python, Django, DRF, Celery, MySQL, Redis, Postman, Github, Linux" [[S]]
+Стэк: Python, Django, DRF, Celery, MySQL, Redis, Postman, Github, Linux" [[S]] [[SL]]
 -----------
 "14240, 169909, "
 Специалист по информационной безопасности (Старший) • Системный инженер
@@ -126818,7 +126818,7 @@ Stack: Rust, TS. [[SL]]
 - Настраивал CI/CD в Teamcity, и локальную инфраструктуру для тестовой среды; [[D]]
 - Участвовал в Архитектурных комитетах с заказчиком; [[D]]
 - Формировал коммерческие предложения для заказчиков под гос. тендеры; [[D]]
-Стэк: youtrack, teamcity, git, rabbitMQ, C#, postgresSQL, sqlite;
+Стэк: youtrack, teamcity, git, rabbitMQ, C#, postgresSQL, sqlite; [[SL]]
 "
 ===========
 "28573, 173665, 556"
@@ -131259,7 +131259,7 @@ Cтек: 1C, CMS (Tilda)"
 разработка бонусной программы: участие в разработке экономической модели, механики и KPI; автоматизация программы на базе 1С; постановка задач команде разработке, разработка пользовательской документации (регламенты, внутренние стандарты и пользовательские инструкции), внедрение в подразделениях (презентации и обучение сотрудников); [[DP]] [[DOC]]
 разработка сайта личного кабинета программы: участие в разработке экранных форм и функциональности; подготовка задач команде разработки; курирование цикла разработки и сопровождение. [[S]]
 Что сделано: внедрена автоматизированная система начисления и списания баллов, используемая как инструмент тактических рекламных кампаний с целью повышения К-удержания клиентов и повышения среднего чека. [[S]] [[MIS]]
-Стек: 1C" [[S]]
+Стек: 1C" [[S]] [[SL]]
 ===========
 "30159, 179056, "
 Бэкенд разработчик (Старший) • Software Engineer
@@ -132690,7 +132690,7 @@ Carbon [[S]]
 - Внедрила элементы геймификации для мотивации сотрудников и повышения их вовлеченности [[S]] [[ACH]]
 в использование портала, используя технологию SSE для передачи данных с сервера на клиент в реальном времени [[S]]
 
-Стэк: Angular, IBM Carbon components, Typescript, RxJs, HTML5, CSS, Git, Docker" [[S]]
+Стэк: Angular, IBM Carbon components, Typescript, RxJs, HTML5, CSS, Git, Docker" [[S]] [[SL]]
 -----------
 "12004, 180094, 34708"
 HTML-верстальщик (Средний) • Frontend-разработчик
@@ -132701,7 +132701,7 @@ WordPress и других
 для платформ
 - Оптимизировала серверную и клиентскую части сайтов и веб-приложений [[D]]
 
-Стэк: JQuery, JavaScript, HTML5, SASS, Bootstrap, ZURB Foundation, Gulp"
+Стэк: JQuery, JavaScript, HTML5, SASS, Bootstrap, ZURB Foundation, Gulp [[SL]]"
 ===========
 "12802, 180161, "
 Менеджер по маркетингу (Ведущий) • Маркетолог
@@ -133872,7 +133872,7 @@ Stack: Swift, MVP, URLSession, UIKit, GCD, CoreData" [[SL]]
 "Внедрил сбор пользовательских метрик в проект, что позволило команде аналитиков определить ключевые этапы пути пользователя и увеличило конверсию на 27%. [[M]]
 Покрыл более чем на 80% юнит и компонентными тестами основные модули проекта, что позволило сократить количество ошибок в проде [[M]]
 Разработал библиотеку пользовательских интерфейсов с переиспользуемыми компонентами, что позволило сократить время разработки новых фичей и обеспечил консистентность дизайн-системы компании [[DP]]
-Стэк: JavaScript, TypeScript, React, PostCSS, Storybook, Jest, Cypress, GraphQL, Node.js, Express.js, Golang" [[M]] [[MIS]]
+Стэк: JavaScript, TypeScript, React, PostCSS, Storybook, Jest, Cypress, GraphQL, Node.js, Express.js, Golang" [[M]] [[MIS]] [[SL]]
 -----------
 "17431, 181461, 28167"
 Фронтенд разработчик (Младший) • Junior Frontend Developer
@@ -135105,15 +135105,15 @@ Email-маркетолог (Младший) • Junior Email Marketing Manager
 "1). Доработки геоинформационной системы электронного документооборота:
 - Выполнял рефакторинг и оптимизацию обработки больших объемов данных. [[D]]
 - Оптимизировал отрисовку объектов на карте OpenLayers [[D]]
-Стэк: ASP.NET MVC, Winforms, Docsvision, OpenLayers, MSSQL.2). Разработка сервиса поиска адресов на основе базы ФИАС: [[D]]
+Стэк: ASP.NET MVC, Winforms, Docsvision, OpenLayers, MSSQL.2). Разработка сервиса поиска адресов на основе базы ФИАС: [[D]] [[SL]]
 - Разработал микросервис для быстрого поиска адресов в базе данных, созданной на основе БД ФИАС [[D]]
 - Реализовал переход внутренних продуктов компании на использование собственного сервиса вместо вендорного решения [[D]]
-Стэк: ASP.NET Core, MSSQL.3). Разработка системы-регистра для международного благотворительного фонда помощи детям с определённой болезнью (не уточняю из-за NDA): [[D]]
+Стэк: ASP.NET Core, MSSQL.3). Разработка системы-регистра для международного благотворительного фонда помощи детям с определённой болезнью (не уточняю из-за NDA): [[D]] [[SL]]
 - Занимался проектированием подхода к хранению сложных и объемных данных(таких, как результаты исследования генома, результаты обследований с локализацией очагов на теле пациента, совместимостью используемых препаратов и т.д). [[D]]
 - Внедрил использование Nested Set для оптимизации в работе с деревьями. [[D]]
-Стэк: PHP, CodeIgniter, Angular, PostgreSQL.3). Доработки системы и мобильного приложения для отзывов и обращений населения: [[D]]
+Стэк: PHP, CodeIgniter, Angular, PostgreSQL.3). Доработки системы и мобильного приложения для отзывов и обращений населения: [[D]] [[SL]]
 - Реализовывал новую функциональность на стороне мобильного приложения. [[D]]
-Стэк: React Native, PHP, CodeIgniter, Angular, PostgreSQL." [[D]]
+Стэк: React Native, PHP, CodeIgniter, Angular, PostgreSQL." [[D]] [[SL]]
 -----------
 "31177, 183089, "
 Бэкенд разработчик (Младший) • Full-stack developer C#
@@ -135122,15 +135122,15 @@ Email-маркетолог (Младший) • Junior Email Marketing Manager
 - Реализовал потоковую передачу медиа-файлов вместо цельных файлов для медиа-плейера в интерфейсе обучения для снижения нагрузки. [[D]]
 - Реализовал средства для переноса и конвертации объемных баз данных из старой версии системы в новую, которые упростили процесс переезда на новую версию. [[D]]
 - Занимался внедрением проекта, составлял руководства пользователей. [[D]] [[DOC]]
-Стэк: ASP.NET Core, JQuery, IBM WebSphere MQ, MSSQL.2). Разработка системы документооборота диспетчеров электроэнергетики: [[D]]
+Стэк: ASP.NET Core, JQuery, IBM WebSphere MQ, MSSQL.2). Разработка системы документооборота диспетчеров электроэнергетики: [[D]] [[SL]]
 - Оптимизировал код, выполняющий работу, связанную с обходом по деревьям [[D]]
 - Убедил коллег и внедрил современный подход к хранению файлов (перенос хранения из БД в локализованное хранилище S3) [[D]]
-Стэк: ASP.NET MVC, JQuery, IBM WebSphere MQ, MSSQL.3). Разработка системы учёта и расчёта показателей готовности энергооборудования: [[D]]
+Стэк: ASP.NET MVC, JQuery, IBM WebSphere MQ, MSSQL.3). Разработка системы учёта и расчёта показателей готовности энергооборудования: [[D]] [[SL]]
 - Убедил отдел в отказе от JQuery и переходе на Vue.js [[D]]
 - Активно внедрял Vue.js, просвещал коллег во особенностях и практиках его использования [[D]]
 - Занимался внедрением и поддержкой проекта [[D]]
 - Занимался менторством младших разработчиков [[MENT]] [[D]]
-Стэк: ASP.NET Core, Vue.js, MSSQL, MSSQL." [[MIS]]
+Стэк: ASP.NET Core, Vue.js, MSSQL, MSSQL." [[MIS]] [[SL]]
 ===========
 "28979, 183101, 34698"
 Фронтенд разработчик (Старший) • Старший фронтенд разработчик
@@ -143624,7 +143624,7 @@ DevOps: Docker, dokku
 Анадитик-технолог
 Сентябрь 2017 — Ноябрь 2018  (1 год и 3 месяца)
 "Создание форм для веб приложения. Писал SQL запросы. [[D]]
-Стэк: JS, PostgreSQL"
+Стэк: JS, PostgreSQL [[SL]]"
 -----------
 "18549, 203677, "
 Разработчик ПО
@@ -143810,7 +143810,7 @@ Tech Lead
 Ведущий разработчик
 Май 2017 — Ноябрь 2017  (7 месяцев)
 "Доведена до этапа внедрения CRM провайдера услуг посредника между производителями мобильных устройств и их запчастей и сервисными центрами, производящими гарантийный ремонт. ( http://4warranty.ru ) [[PURL]] [[C]]
-Стэк: Yii2, bootstrap.
+Стэк: Yii2, bootstrap. [[SL]]
 Реализовано:
 биллинглогированиеинтеграция внешних APIподсистема отчетов"
 -----------
@@ -148066,7 +148066,7 @@ Frontend Разработчик
 Сентябрь 2021 — Сентябрь 2022  (1 год и 1 месяц)
 "Работал над платформой ""Сбер
 Транспорт"" — маркетплейс транспортных услуг для коммерческих и бюджетных предприятий, позволяющий автоматизировать процессы, сделать их прозрачными и значительно снизить расходы на транспортные услуги. Этот мультифункциональный инструмент управления объединяет заказчиков и исполнителей (таксопарки, логистические компании, станции техобслуживания и др.) на одной площадке и обеспечивает решение транспортных задач любого масштаба на всей территории РФ. [[DP]]
-Стэк:Spring Framework, Kafka, Zookeper, Consul, PostgreSQL, Docker" [[MIS]]
+Стэк:Spring Framework, Kafka, Zookeper, Consul, PostgreSQL, Docker" [[MIS]] [[SL]]
 -----------
 "35170, 218284, 32277"
 Бэкенд разработчик • Java Developer
@@ -149094,7 +149094,7 @@ QA Engineer Manual
 Октябрь 2023 — По настоящее время  (2 года и 6 месяцев)
 "Тип продукта: Продуктовая разработка, крипто банк, проекты авторизации и настройки
 Команда: 14 фронт, 18 бэк, 5 проджект, 4 дизайнера [[M]]
-Стэк: Vue, Typescript, Jest, VueX, VueRouter, RESTful, Storybook, Tilewind
+Стэк: Vue, Typescript, Jest, VueX, VueRouter, RESTful, Storybook, Tilewind [[SL]]
 Инструменты коммуникации: Jira, Sluck
 Организация кодовой базы: Gitlab по GitlabFlow
 Обязанности:
@@ -149641,7 +149641,7 @@ Junior Python developer
 - Создал CRM-систему для KOL (key opinion leaders), интегрируя Redis и PostgreSQL, [[D]]
 — обработка 1000 взаимодействий в день. [[D]]
 - Возглавил техчасть отборочных на M3 World Championship для NA, развернув инфраструктуру за 2 недели, обеспечив uptime 99.9% для 50 000 участников.
-Стэк: Golang, Node.js, Docker, SQL (PostgreSQL, MariaDB, SQLite), ORM/запросы, NoSQL (Redis), Git (GitHub), Linux (Ubuntu 20.04), Nginx." [[M]] [[MIS]]
+Стэк: Golang, Node.js, Docker, SQL (PostgreSQL, MariaDB, SQLite), ORM/запросы, NoSQL (Redis), Git (GitHub), Linux (Ubuntu 20.04), Nginx." [[M]] [[MIS]] [[SL]]
 -----------
 "11470, 221238, "
 C++/Python Developer (Младший) • C++/Python Developer
@@ -159159,7 +159159,7 @@ PHP-разработчик
 Бэкенд разработчик (Старший) • Разработчик SQL
 Февраль 2025 — По настоящее время  (1 год и 2 месяца)
 "Разработка на T-SQL, Reporting service Проект - сопряжение справочника ЦКС (центральный клиентский справочник) с Московской биржей MOEX. Обогащение клиентских данных. Обязанности - разработка внутренней логики на стороне MS SQL, разработческое тестирование моего проекта (rest API + Postman). Команда проекта - два разработчика включая меня. [[DP]]
-Технологии: T-SQL"
+Технологии: T-SQL [[SL]]"
 -----------
 "32742, 222274, "
 Главный разработчик SQL
@@ -159293,7 +159293,7 @@ Java-разработчик
 для обновления схемы таблиц в PostgreSQL; [[S]] [[ACH]]
 - Оптимизировал запросы к БД на 30% плюс решение N+1 проблем. [[S]] [[M]] [[PW]]
 
-Стэк: Java 21, Spring Boot, Spring Security, JWT, RabbitMQ, PostgreSQL, QuestDB, JUnit, [[S]]
+Стэк: Java 21, Spring Boot, Spring Security, JWT, RabbitMQ, PostgreSQL, QuestDB, JUnit, [[S]] [[SL]]
 Mockito, TestContainers, Docker, Gradle, Hibernate, Jira, Confluence, GitLab CI/CD." [[S]]
 ===========
 "11526, 222753, "
@@ -159802,7 +159802,7 @@ Fullstack-разработчик
 Август 2021 — Февраль 2022  (7 месяцев)
 "Поддержка дилерского портала
 
-Стек: .NET Core 2.1 + Angular 2 (6)" [[DELETE]]
+Стек: .NET Core 2.1 + Angular 2 (6)" [[DELETE]] [[SL]]
 -----------
 "29665, 223061, 59101"
 Десктоп разработчик (Старший) • Senior Software Engineer (C# + Avalonia + C++)
@@ -163262,7 +163262,7 @@ SEO-специалист • SEO-специалист
 3. Интегрированием и конфигурированием SwiftLint и XcodeGen в проект [[D]]
 4. Планированием задач на спринт
 Работал по модели GitFlow. Agile, Scrum, Jira. [[MTH]] [[AGL]]
-Стэк: Swift, UIKit, SnapKit, GCD, VIPER, SPM, SwiftLint, XcodeGen [[D]]"
+Стэк: Swift, UIKit, SnapKit, GCD, VIPER, SPM, SwiftLint, XcodeGen [[D]] [[SL]]"
 -----------
 "33356, 223795, "
 Разработчик мобильных приложений • IOS разработчик
@@ -163275,7 +163275,7 @@ SEO-специалист • SEO-специалист
 Репозиторий - https://github.com/SASHKEVICH/EHM--------FakeNFTПриложение имитирует работу NFT-маркетплейс. Командный проект, где работало 3 человека. Занимался разработкой экрана Корзины. [[PURL]]
 Поддерживается локализация на русский и английский языки. Присутствует тёмная тема.
 Мной написаны 13 Unit-тестов. [[M]]
-Стэк: Swift, UIKit, UITableView, UICollectionView, URLSession, MVVM+R, AutoLayout, SPM, SwiftLint
+Стэк: Swift, UIKit, UITableView, UICollectionView, URLSession, MVVM+R, AutoLayout, SPM, SwiftLint [[SL]]
 Репозиторий - https://github.com/SASHKEVICH/iOS-FakeNFT-StarterProject-Public [[PURL]]"
 ===========
 "24488, 223805, 24908"
@@ -174709,7 +174709,7 @@ Java Backend developer
 Февраль 2022 — По настоящее время  (4 года и 2 месяца)
 "Генерировал идеи для развития продукта- Составлял ТЗ- Оценивал возможности применения продукта на рынке- Разрабатываю backend часть продукта основного продукта (аналог маркетплейса) [[DOC]]
 - Выполняю разработку backend части для заказчиков из вне.К сожалению примеры кода с работы не могу предоставить, коммерческая тайна. [[D]]
-Stack:MySQL
+Stack:MySQL [[SL]]
 Java 17MavenSpring" [[SL]]
 ===========
 "27731, 224705, 634668"
@@ -179241,7 +179241,7 @@ Upscaler - Enhance image resolution with AIFace swapper - замена лиц с
 Ноябрь 2020 — Ноябрь 2022  (2 года и 1 месяц)
 "Система управления инцидентами на сетях ПАО Ростелеком. [[S]]
 Обязанности: исправление багов, добавление новой функциональности, рефакторинг существующего кода, интеграции с внешними системами. [[S]]
-Стэк технологий: SpringBoot, java8, kotlin, camunda, liquibase, gradle, postgresql, linux, rabbitmq, hibernate, jpa, junit, git, solr." [[S]]
+Стэк технологий: SpringBoot, java8, kotlin, camunda, liquibase, gradle, postgresql, linux, rabbitmq, hibernate, jpa, junit, git, solr." [[S]] [[SL]]
 -----------
 "35887, 225103, "
 Бэкенд разработчик • Java Developer
@@ -182287,7 +182287,7 @@ NDA. ЛК клиентов крупной компании в сфере ЖКХ�
 Стек: React, GraphQL, GitFlowподача показанийоплата счетовоформление услугмного сложных форм и интеграций со внешними сервисами [[SL]] [[1]]
 NDA. Проект для хранения артефактов приложения (Frontend) [[1]] [[AP]]
 Роль: Senior Frontend-разработчик [[1]] [[RM]]
-Стэк: ReactJSРепозитории артефактов [[1]]
+Стэк: ReactJSРепозитории артефактов [[1]] [[SL]]
 Хранение арттефактов приложений (php, python, js, ...) [[P]]Манипуляция с артефактами" [[T]] [[1]]
 -----------
 "35721, 225412, 59048"
@@ -184373,7 +184373,7 @@ e. Кадры: координация работы команды проекта
 Бэкенд разработчик (Средний) • Ведущий разработчик ПО
 Январь 2025 — По настоящее время  (1 год и 2 месяца)
 "Проект Сбербанка (инкассация). Техническая трансформация проекта. [[1]]
-Стэк:Spring Boot · Java · Kotlin ·REST · Maven · Git · BitBacket · Jira· Jenkins · Docker · Liquibase · Flyway · PostgreSql · Микросервисы · Модульный монолит [[1]]
+Стэк:Spring Boot · Java · Kotlin ·REST · Maven · Git · BitBacket · Jira· Jenkins · Docker · Liquibase · Flyway · PostgreSql · Микросервисы · Модульный монолит [[1]] [[SL]]
 Задачи:Смена технологического стека проекта: замена БД (oracle -> postgreSql), версий языка и библиотек (java 8 -> java 17, Spring Boot 2.7 -> 3.2) [[D]] [[1]]
 Техническая трансформация проекта: отделение части функционала в сервисы; разделение данных; организация межсервисных взаимодействий (rest, kafka) [[1]]
 Решение бизнес-задач: написание нового функционала на различных языках (java, kotlin), работа с фронтенд-частью (javaScript) [[T]] [[1]]
@@ -184883,7 +184883,7 @@ Full stack-разработчик
 Фулстек разработчик (Старший) • Инженер-программист C# (Fullstack разработчик)
 Май 2021 — Февраль 2022  (10 месяцев)
 "Senior .NET Developer | Автоматизация нефтедобычи. Основной заказчик - АО ""Нафтагаз"".
-Стэк: .NET 5, EntityFramework Core, PostgreSQL, ReactJS (AntD), GTKSharp(C#), xUnit.
+Стэк: .NET 5, EntityFramework Core, PostgreSQL, ReactJS (AntD), GTKSharp(C#), xUnit. [[SL]]
 - Разработка с нуля системы мониторинга оборудования на нефтяных месторождениях (frontend, backend и БД). Оборудование на скважинах рассылает телеметрию на веб-сервер, где данные принимаются и обрабатываются. [[D]]
 - Добавил расчет происходивших операций в зависимости от данных телеметрии, пересылаемой со скважин с применением математических основ анализа данных (Метод наименьших квадратов). На основе массива данных телеметрии о скорости вращения бура, изменения глубины сверла, давления в скважине происходит расчет тенденции роста или спада данных. По совокупности разных данных происходит расчет, какая именно операция происходила в момент времени (бурение, простой, холостой ход, промывка скважины и т.д.). [[D]]
 - Добавил отображение расчитанных в аналитике данных в виде графиков в браузере. [[D]]
@@ -184902,7 +184902,7 @@ Full stack-разработчик
 Фулстек разработчик (Средний) • Инженер-программист C# (Fullstack разработчик)
 Март 2020 — Сентябрь 2020  (7 месяцев)
 "EAE-Consult специализируется на предоставлении услуг системной интеграции, консалтинга, разработки, внедрения и поддержки программных продуктов. [[C]]
-Стэк: C#, ASP.Net Core, MSSQL, DevExpress XAF (Express application framework), Microsoft Reporting Service, JS, Jquery, TS, ReactJS.
+Стэк: C#, ASP.Net Core, MSSQL, DevExpress XAF (Express application framework), Microsoft Reporting Service, JS, Jquery, TS, ReactJS. [[SL]]
 - Разработка и поддержка информационных систем для Пермского филиала ПАО ""Лукойл"" (одна из крупнейших нефтедобывающий организаций). Из больших проектов были система учета рисков, система учета юридических событий (судебные заседания, слушания, документация и т.д.), система генерации отчетов деятельности организации для руководства, блог генерального директора для сотрудников филиала. [[D]]
 - Разработка автоматической рассылки в корпоративную почту (с учетом времени событий, рабочего/нерабочего времени, выходных и т.д.). [[D]]
 - Создание отчетов Microsoft Reporting Service и их интеграция во frontend. [[D]]
@@ -184913,7 +184913,7 @@ Frontend-разработчик
 Март 2018 — Август 2019  (1 год и 6 месяцев)
 "Front-end разработчик сервисов автоматического обзвона и рассылки sms Zvonobot. Сервис позволяет пользователям создать дерево звуковых роликов (начиная от приветственного), где бот распознает ответ собеседника и в зависимости от ответа проигрывает тот или иной ролик из созданного дерева. [[P]] Заскриптованная имитация разговора с человеком в виде предзаписанных клиентом роликов или же сгенерированной речи человека из текста. [[PW]]
 
-Стэк: JS, Angularjs, CSS, ngBootstrap.
+Стэк: JS, Angularjs, CSS, ngBootstrap. [[SL]]
 
 - Поддержка и разработка нового функционала frontend. [[D]] [[PW]]
 - Добавил интеграцию с сервисами Яндекс по генерации голоса из текста. [[PW]]
@@ -186678,7 +186678,7 @@ Github: https://github.com/mrKazzila/shortener_url_apiВнедрил чисту�
 "21724, 225995, 110"
 Бэкенд разработчик (Средний) • Middle Python developer
 Февраль 2024 — Июль 2025  (1 год и 6 месяцев)
-"Стэк: Python, FastAPI, PostgreSQL, CockroachDB, etcd, SQLAlchemy, Alembic, Pydantic, pytest, Typer, GitLab, Linux, systemctl
+"Стэк: Python, FastAPI, PostgreSQL, CockroachDB, etcd, SQLAlchemy, Alembic, Pydantic, pytest, Typer, GitLab, Linux, systemctl [[SL]]
 Исправил отказ БД: воркер зависал/таймаутился и оставлял задачи в очереди etcd без записи в БД; добавил recovery при старте — обработку зависших задач и дозапись результатов в БДУпростил reapply-config для iSCSI gateway, вместо повторных проверок и пересборки параметров стал применять актуальную конфигурацию из etcd (source of truth), убрав лишнюю логику и потенциальные расхождения
 Внедрил сервис автоматической дефрагментации etcd
 Реализовал интеграцию с LDAP для авторизации и управления доступом [[PDS]]
@@ -186688,7 +186688,7 @@ Github: https://github.com/mrKazzila/shortener_url_apiВнедрил чисту�
 "21725, 225995, 95404"
 Инженер по автоматизации тестирования (Средний) • Software Development Engineer in Test
 Июль 2020 — Апрель 2023  (2 года и 10 месяцев)
-"Стэк: Python, ООП, Git, GitHub, Bash, TeamCity, Confluence, Asana API, GoogleSpreadsheet API, Charles, ADB, Vault
+"Стэк: Python, ООП, Git, GitHub, Bash, TeamCity, Confluence, Asana API, GoogleSpreadsheet API, Charles, ADB, Vault [[SL]]
 Разработал и внедрил систему анализа логов автотестов [[PDS]]
 Интегрировал работу с Google Spreadsheets API для работы с балансом в автотестах
 Разработал и поддерживал более 50 UI-автотестов для проверки событий, туториалов и матч-3 в игре
@@ -189821,7 +189821,7 @@ NPM-пакет для сбора логов и ошибок с интеграц�
 Реализовал Telegram чат-бота с мини-приложением, расширив каналы взаимодействия пользователей с продуктом
 Подобрал и внедрил специализированные JS-библиотеки.
 Участвовал в постоянных code-review, рефакторингу, помощи своим коллегам
-Стэк: Ruby On Rails 7, Ruby 3.3, Kafka, PostgreSQL, Yandex Cloud"
+Стэк: Ruby On Rails 7, Ruby 3.3, Kafka, PostgreSQL, Yandex Cloud [[SL]]"
 -----------
 "28153, 226313, 43506"
 Бэкенд разработчик (Старший) • Ruby on Rails Developer
@@ -189841,7 +189841,7 @@ NPM-пакет для сбора логов и ошибок с интеграц�
 "Проектная работа. Проектирование и разработка внутреннего сервиса компании. [[PDS]]
 Спроектировал, разработал и сверстал приложение для показа рекламы в заведениях. [[D]] [[PDS]]
 В процессе были использованы подходы к проектированию высоконагруженных систем.
-Стэк: Ruby 2.7.1, Rails 5.2, PSQL 12, Capistrano"
+Стэк: Ruby 2.7.1, Rails 5.2, PSQL 12, Capistrano [[SL]]"
 -----------
 "28155, 226313, "
 Бэкенд разработчик (Средний) • Ruby on Rails Developer
@@ -189850,7 +189850,7 @@ NPM-пакет для сбора логов и ошибок с интеграц�
 В ходе работы были оптимизированы ресурсоемкие запросы агрегации неоднородных данных. Разработаны модули внешнего обогащения с помощью различных партнерских API. Перенесен на Ruby on Rails внутренний проект с PHP. Приняты решения по изменению архитектуры и рефакторингу большей части всего приложения. Ну и само собой расширен весь базовый функционал по требованиям заказчика.
 В процессе также стояла задача полностью переверстать проект, с использованием haml, less, coffeescript, turbo-rails.
 Получен дополнительный опыт поддержки отдельного модуля приложения на PHP, redis.
-Стэк: Ruby 2.3, Ruby 2.7.1, Rails 4.3.5, Rails 5.2, PSQL 12, Capistrano, PHP 5.6"
+Стэк: Ruby 2.3, Ruby 2.7.1, Rails 4.3.5, Rails 5.2, PSQL 12, Capistrano, PHP 5.6 [[SL]]"
 -----------
 "28156, 226313, "
 Веб-разработчик • Web developer
@@ -189859,7 +189859,7 @@ NPM-пакет для сбора логов и ошибок с интеграц�
 В процессе работы также пришлось освоить большое количество CMS, подходов к разработке как небольших порталов, так и внедрении сложных систем, интернет магазинов, сервисов по продаже билетов.
 В обязанности входило ведение проектов, разработка концепций и защита оных перед заказчиками, верстка, добавление фичей, отчетностей, модулей и систем для автоматизации бизнес процессов, ввел администрирование серверов.
 
-Стэк: Ruby on Rails, Sinatra, PHP, Laravel, 1C, Python, Django, Less, Sass, CSS, JavaScript [[NOLABEL]]"
+Стэк: Ruby on Rails, Sinatra, PHP, Laravel, 1C, Python, Django, Less, Sass, CSS, JavaScript [[SL]]"
 -----------
 "24288, 226328, "
 Менеджер по продажам • Специалист отдела продаж
@@ -199154,7 +199154,7 @@ Drunke Bar — промо-сайт бара [[S]] [[PL]]
 Ноябрь 2015 — Август 2017  (1 год и 10 месяцев)
 "Компания: ""585GOLD"", cеть ювелирных магазинов. [[S]] [[C]]
 Основной продукт: интернет-магазин zoloto585.ru [[S]]
-Стэк: PHP/Bitrix24/JS/LESS/БЭМ [[S]]
+Стэк: PHP/Bitrix24/JS/LESS/БЭМ [[S]] [[SL]]
 Команда: 6 человек (дизайнер, 2 бэкенда, 3 фронтенда) [[S]]
 Роль: frontend-разработчик, верстальщик [[S]]
 Типовой функционал: [[S]]
@@ -200651,9 +200651,9 @@ github.com/tire26
 1. Лабораторная работа:Реализовал структуры данных: связанный список, массив и хэш-мапу в соответствии с java codestyle. [[PDS]]
 2. Курсовые работы: [[EDU]]
 - Командой (5 человек) разработали приложение ""Календарь"" (использовали hostedredmine, работали по методологии scrum). [[D]] [[MTH]] [[PL]]
-Стэк: java, javaFX, postgreSQL. [[D]]
+Стэк: java, javaFX, postgreSQL. [[D]] [[SL]]
 - Самостоятельно разработал клиент-серверное приложение: информационная система предназначена для автоматизации сбора, использования и хранения информации о процессе обучения студентов. [[D]]
-Стэк: java, spring core, spring mvc, spring web, spring jpa.
+Стэк: java, spring core, spring mvc, spring web, spring jpa. [[SL]]
 3. Участие в хакатонах: [[D]] [[CONF]]
 - Хакатон ""Лидеры цифровой трансформации: сервис расчёта инвестиций в развитие промышленного предприятия"", отвечал за backend блок. Команда 5 человек.
 Стэк: java, postgreSQL, spring WebFlux. [[SL]]
@@ -200671,7 +200671,7 @@ github.com/tire26
 На данный момент могу выделить 2 своих проекта как самых сложных:1.
 Клиент-серверное приложение по управлению информацией в ВУЗе. [[P]]Информационная система предназначена для автоматизации сбора, использования и хранения информации о процессе обучения студентов. [[P]]Стэк: Java,Hibernate, PostgreSQL, JavaFXСсылка на github: https://github.com/tire26/IS_Students2.Написал web-приложение на MVC архитектуре. [[LINK]] [[PURL]]
 Система схожа по функционалу и решаемым задачам на предыдущий проект.
-Стэк: java, spring core, spring mvc, spring web, spring jpa,Ссылка на github: https://github.com/tire26/StudentDatabaseMVCСсылка на github:https://github.com/tire26" [[MIS]] [[LINK]] [[PURL]]
+Стэк: java, spring core, spring mvc, spring web, spring jpa,Ссылка на github: https://github.com/tire26/StudentDatabaseMVCСсылка на github:https://github.com/tire26" [[MIS]] [[LINK]] [[PURL]] [[SL]]
 -----------
 "23195, 228315, "
 Программист-стажёр
@@ -200680,10 +200680,10 @@ github.com/tire26
 1. Внутренний онлайн телефонный справочник.
 Проект состоит из серверной и клиентской частей.
 Серверная часть реализована на REST архитектуре. Также сервер имеет интеграцию с Р7 Хранилище. Информация автоматически считывается из хранилища каждый день.
-Стэк: java, spring boot, postgreSQL, javascript, html, css, jQuery, ajax, apache tomcat server. [[D]]
+Стэк: java, spring boot, postgreSQL, javascript, html, css, jQuery, ajax, apache tomcat server. [[D]] [[SL]]
 2. Программа по отображению интерактивной карты.
 Скрипт обрабатывает информацию, полученную с автоматического REST сервера 1С Предприятие.
-Стэк: javascript, html, css, jQuery, ajax. [[D]]"
+Стэк: javascript, html, css, jQuery, ajax. [[D]] [[SL]]"
 ===========
 "27644, 228327, 634445"
 Менеджер продукта (Ведущий) • Ведущий менеджер продукта
@@ -202095,7 +202095,7 @@ https://youtu.be/Ka_mqESuhf0" [[S]]
 Разработчик мобильных приложений (Старший) • Главный инженер по разработке
 Февраль 2024 — По настоящее время  (2 года и 3 месяца)
 "Участвовал в разработке мессенджера. В команде было 10 андроид-разработчиков. Развивал, рефакторил экран сообщение и добавлял в него функционал (статусы, реакции, сохранение в БД и т.д.). [[DP]]
-Стэк: Kotlin, Coroutines, Decompose, Flow, WebSockets, Hilt, Retrofit 2, ExoPlayer, Room
+Стэк: Kotlin, Coroutines, Decompose, Flow, WebSockets, Hilt, Retrofit 2, ExoPlayer, Room [[SL]]
 Архитектура: BLoC/MVVM"
 -----------
 "37009, 228711, "
@@ -202109,7 +202109,7 @@ https://youtu.be/Ka_mqESuhf0" [[S]]
 - общие задачи: написание юнит-тестов, исправление багов, корректировка технического задания с продуктовыми менеджерами и аналитиками; [[D]] [[DK]]
 - оптимизация времени сборки проекта (выключение некоторых флагов gradle, удаление неиспользуемых ресурсов и файлов, ускорило сборку на 2%); [[M]]
 - ликвидация технического долга: миграция асинхронных операций с RxJava2 на Flow+Corotines, переписывание архитектуры с UberRIBs на MVI, мигация UI с CustomView на Jetpack Compose, DI с Dagger2 на Hilt; [[D]]
-Стэк: Kotlin, Compose, Flow/RxJava2, Hilt, Coroutines, Room, Kaspresso, WorkManager;
+Стэк: Kotlin, Compose, Flow/RxJava2, Hilt, Coroutines, Room, Kaspresso, WorkManager; [[SL]]
 Архитектура: Uber RIBs, переписывается на MVI + Jetpack Compose;
 Причина ухода: решил отдохнуть от интенсивных задач и напряженной работы и развиваться вверх [[INT]] [[LEAVE]]"
 ===========
@@ -205411,7 +205411,7 @@ GrafanaGraylogJaeger [[1]]"
 Июнь 2024 — По настоящее время  (1 год и 10 месяцев)
 "Проект: Масштабный проект по разработке ERP-системы. [[P]] [[S]] [[PH]]
 Команда: Работа в кросс-функциональной команде по гибридной методологии (Kanban/Waterfall). Ведение и актуализация проектных документаций (Word, Jira, Confluence) [[S]] [[DOC]]
-Стек: Микросервисная архитектура. [[S]]
+Стек: Микросервисная архитектура. [[S]] [[SL]]
 Обязанности: [[S]]
 Описание технических требований на основании БТ, ДБТ с использованием User Story, Use Case. Анализ AS-IS и проектирование TO-BE процессов. Подготовка технических заданий: описание функциональности, сценариев, интерфейсов, масштабирования. [[D]]
 Описание бизнес процессов с помощью BPMN, PlantUML для Sequence-диаграмм и диграмм класса, а так же С4 для описаний интеграций между сервисами. [[D]]
@@ -206324,7 +206324,7 @@ Unity-developer
 - Развертывал у себя сервер через docker-compose
 - Работал над отправкой и получением данных из Nakama server [[D]]
 - Исправлял ошибки на клиенте и добавлял новый функционал
-Стэк: Unity, NakamaServer, docker, docker-compose"
+Стэк: Unity, NakamaServer, docker, docker-compose [[SL]]"
 -----------
 "23665, 229675, 62164"
 Разработчик приложений (Средний) • Программист-разработчик
@@ -206333,7 +206333,7 @@ Unity-developer
 - Работал над исправлением багов (воспроизводил баг, находил причину, разбирался в работе приложения, фиксил баг) [[D]]
 - Правил дизайн приложения по макетам из Figma
 - Участвовал в разработке фич (создавал новый функционал учитывая архитектурные особенности, работал с анимациями, отправкой и принятием данных с сервера, добавлял отправку статистики, подготавливал алгоритмы для A/B тестов) [[D]]
-Стэк: Unity, работал с кастомными решениями в проекте, CI/CD" [[D]]
+Стэк: Unity, работал с кастомными решениями в проекте, CI/CD" [[D]] [[SL]]
 -----------
 "23666, 229675, "
 Разработчик приложений (Младший) • Программист
@@ -208086,20 +208086,20 @@ Mobile Developer
 Фронтенд разработчик (Ведущий) • Frontend lead developer
 Январь 2024 — По настоящее время  (2 года и 2 месяца)
 "Разработка геоинформационной системы. React, Maplibre/deck.gl Большой объём данных, WebSocket, WebWorker- Разработка и поддержка клиентской части веб-приложения- Оптимизация алгоритмов для рендеринга большого объёма данных [[DP]]
-Стэк: React 19, Jira, GitLab, Maplibre, Deck.gl
+Стэк: React 19, Jira, GitLab, Maplibre, Deck.gl [[SL]]
 - Статья по результатам https://habr.com/ru/articles/922388/"
 -----------
 "19317, 230042, "
 Фронтенд разработчик (Старший) • Frontend developer
 Март 2023 — Октябрь 2023  (8 месяцев)
 "Разработка frontend части документооборота. Взаимодействие с backend. [[RM]]
-Стэк: Angular 18+, NgRx, Jest, Jira, GitLab" [[DELETE]]
+Стэк: Angular 18+, NgRx, Jest, Jira, GitLab" [[DELETE]] [[SL]]
 -----------
 "19318, 230042, 34"
 Фронтенд разработчик (Старший) • Frontend developer
 Июль 2019 — Март 2023  (3 года и 9 месяцев)
 "Участие в различных проектах Тинькофф Бизнес. Справочники, Валютные платежи.
-Стэк: Angular 16+, NgRx, Jest, Cypress, Jira, GitLab [[NOLABEL]]"
+Стэк: Angular 16+, NgRx, Jest, Cypress, Jira, GitLab [[SL]]"
 ===========
 "31448, 230045, 62036"
 Фронтенд разработчик (Ведущий) • Фронтенд разработчик
@@ -208927,7 +208927,7 @@ Junior Scala Developer
 - DevOps: написание bash скриптов для управление кластером flink [[D]]
 - DevOps: доработка jenkins пайплайн билда и деплоя приложения [[D]]
 - Clickhouse: поиск возможностей снизить утилизацию кластера, анализ типов и продолжительности запросов [[D]]
-Стэк: java 17, flink, clickhouse, kafka, postgres, spring boot, jenkins, openshift, ni-fi, jenkins, liquibase" [[D]]
+Стэк: java 17, flink, clickhouse, kafka, postgres, spring boot, jenkins, openshift, ni-fi, jenkins, liquibase" [[D]] [[SL]]
 -----------
 "31379, 230158, "
 Бэкенд разработчик (Средний) • Java Developer
@@ -212463,7 +212463,7 @@ Student
 Фулстек разработчик (Старший) • Старший фулстек разработчик
 Сентябрь 2024 — Февраль 2025  (6 месяцев)
 "Основной продукт — мультивалютный кошелек с KYC/AML верификацией [[P]]
-Используемый стек: NodeJS, Solidity, Redis
+Используемый стек: NodeJS, Solidity, Redis [[SL]]
 Разработал смарт-контракты для Tron и EVM-совместимых сетей, реализующие механизм эскроу-сделок с AML-проверкой входящих транзакций [[PDS]]
 Разработал relayer сервис для интеграции кошелька [[PDS]]"
 -----------
@@ -212471,7 +212471,7 @@ Student
 Фулстек разработчик (Старший) • Senior fullstack engineer
 Август 2024 — Март 2025  (8 месяцев)
 "Компания разрабатывает инструменты для разработки образовательных продуктов. [[C]]
-Используемый стек: Go, Python, LangChain, Ruby on Rails
+Используемый стек: Go, Python, LangChain, Ruby on Rails [[SL]]
 Разработал сервис для разработки уроков с помощью ChatGPT APIПеревел ряд сервисов — генерации уроков и структур — с Ruby on Rails на Go, ускорил API на 60–70%Разработал шаблоны и архитектуру дальнейшей разработки (Kafka, Go+gRPC)" [[M]] [[T]]
 -----------
 "27135, 230798, 21669"
@@ -212521,7 +212521,7 @@ C#/.NET-разработчик
 Январь 2014 — Октябрь 2021  (7 лет и 10 месяцев)
 "Разработка компонентов web приложения. [[D]]
   В мои обязанности входили правка ошибок и реализация нового функционала.
-    Используемый стек: ASP.Net MVC, на Frontend - jQuery и компоненты DevExtreme, БД MSSQL.
+    Используемый стек: ASP.Net MVC, на Frontend - jQuery и компоненты DevExtreme, БД MSSQL. [[SL]]
     Обнаружение, документирование и отслеживание дефектов."
 -----------
 "13122, 230810, "
@@ -223412,11 +223412,11 @@ Fullstack разработка проекта с нуля, с акцентом �
 Фронтенд разработчик (Младший) • Frontend-разработчик
 Сентябрь 2022 — Июнь 2023  (10 месяцев)
 "Разработал в составе scrum-команды фронтенд часть:Проект для разработчика и производителя оборудования силовой электроники.
-Стэк: PUG, SCSS, JS (ES6), БЭМ, Git, Gulp, Webpack, Figma.
+Стэк: PUG, SCSS, JS (ES6), БЭМ, Git, Gulp, Webpack, Figma. [[SL]]
 Интернет магазин фото и видео-техники.
-Стэк: React, TypeScript, Redux, Webpack
+Стэк: React, TypeScript, Redux, Webpack [[SL]]
 Перевод с JavaScript на TypeScript Веб веб-сервиса для организатора квестов
-Стэк: React, TypeScript, Redux, Webpack, Leaflet
+Стэк: React, TypeScript, Redux, Webpack, Leaflet [[SL]]
 При тестировании использовал Jest и React Testing Library [[NOLABEL]]"
 -----------
 "23747, 238595, 45361"
@@ -224027,7 +224027,7 @@ Junior Frontend Developer
 Фронтенд разработчик (Средний) • Специалист по разработке
 Декабрь 2023 — По настоящее время  (2 года и 4 месяца)
 "Разрабатывал ИС для автоматизации процессов заказа услуг. [[PDS]]
-Стэк: React, Typescript, Redux Toolkit, RTK Query, Webpack, Feature-Sliced Design
+Стэк: React, Typescript, Redux Toolkit, RTK Query, Webpack, Feature-Sliced Design [[SL]]
 
 Контрибьютил в opensource UI-kit от Газпромнефти (@consta/uikit).
 
@@ -225404,7 +225404,7 @@ Senior fullstack developer
 Бэкенд разработчик (Старший) • Senior Back-end Developer
 Февраль 2025 — Август 2025  (7 месяцев)
 "Разработка новых фич и сопровождение монолита, код ревью коллег, рефакторинг устаревших участков кода. [[D]]
-Стэк: symfony5.4, php 8.1"
+Стэк: symfony5.4, php 8.1 [[SL]]"
 -----------
 "23045, 241950, 5409"
 Бэкенд разработчик (Старший) • backend developer
@@ -226288,9 +226288,9 @@ TFT(darts) + Transfer Learning. -> FastApi"
 Фронтенд разработчик • Frontend-разработчик
 Декабрь 2020 — Сентябрь 2021  (10 месяцев)
 "Работа с клиентским приложением крупного российского банка, адаптация приложения под средства чтения контента для людей с ограниченными возможностями
-Стэк: Vue, Vuex, Nuxt, TypeScript
+Стэк: Vue, Vuex, Nuxt, TypeScript [[SL]]
 Разработка оптового-интернет магазина и админпанели. Реализация клиент-серверного взаимодействия. Написание функциональных компонентов с использованием React-хуков. Взаимодействие компонентов с Redux-store. Работа с dadata, формами, jwt, local storage [[DP]]
-Стэк: React, Redux, Redux Toolkit, Next, TypeScript
+Стэк: React, Redux, Redux Toolkit, Next, TypeScript [[SL]]
 Использованные библиотеки: lodash, bootstrap, axios"
 -----------
 "19814, 242231, "
@@ -226956,7 +226956,7 @@ Django, Django ORM, PostgreSQL, TelegramBotAPI, Linux, Git" [[S]]
 - Проектирование контрактов взаимодействия внутри системы [[D]] [[PW]]
 - Работа с требованиями БА (работа в команде была устроена без СА) [[D]] [[PW]]
 - Участие в разборе инцидентов [[D]] [[PW]]
-Стек:Kotlin;
+Стек:Kotlin; [[SL]]
 Spring boot;
 kotest, mockk;
 PostgreSQL;
@@ -230396,7 +230396,7 @@ ________________________________________________________________________________
 Полностью декомпозировал и уточнял детали у бизнеса по сбору метрик на проекте. В результате собралнеобходимые метрики из разных сервисов команды, подготовил дашборды с бизнес-метриками и метриками спользовательской активностью [[RES]]
 Мигрировал данные с Vertica на Trino. Оптимизировал Trino кластер для более эффективной работы сданными
 Полностью лидил и реализовал стрим с заменой оркестрации Airflow на Kubeflow
-Стэк: Python3, Go, Aiohttp, PostgreSQL, Trino, Vertica, Kafka" [[M]]
+Стэк: Python3, Go, Aiohttp, PostgreSQL, Trino, Vertica, Kafka" [[M]] [[SL]]
 -----------
 "12492, 251110, 22"
 Бэкенд разработчик (Старший) •
@@ -230419,7 +230419,7 @@ Kubernetes, Docker"
 Август 2022 — Февраль 2024  (1 год и 7 месяцев)
 "Работал над WMS системой. Конкретнее, расширял API, интегрировался с внутренними сервисами, оптимизировал запросы в PostgreSQL, ClickHouse. Реализовал складские операции, контроль остатков и сроков годности продуктов, подсчет аналитических метрик по складу realtime. Реализовал тг-бота для директоров склада и супервайзеров, для обработки критических событий на складе. Проект писали по TDD (покрытие более 90%). [[M]] [[MTH]]
 Активное взаимодействие с продуктовой командой для анализа требований и определения приоритетных задач, которые непосредственно влияли на бизнес-процессы. [[RM]]
-Стэк:Python3, Aiohttp, pytestPostgreSQL, MongoDB, ClickHouseSQSKubernetes, Docker"
+Стэк:Python3, Aiohttp, pytestPostgreSQL, MongoDB, ClickHouseSQSKubernetes, Docker [[SL]]"
 -----------
 "12494, 251110, 59043"
 Бэкенд разработчик (Средний) • Python разработчик
@@ -231667,7 +231667,7 @@ Stack: Python, Pandas, NumPy." [[SL]]
 - Подключение платежных систем [[D]]
 - Интеграция игровых сервисов [[D]]
 - Настройка конфигурации сервера (NGINX, Supervisor) [[T]]
-Стек технологий: Django Rest;
+Стек технологий: Django Rest; [[SL]]
 Frontend: Vue.js"
 ===========
 "35869, 262179, 45911"
@@ -232690,7 +232690,7 @@ ________________________________________________________________________________
 "Разработка и поддержка высокопроизводительных Android-приложений на языках Java и Kotlin. [[S]]
 Мобильное приложение ""Master SKL"" (АИС управления заявками на сервисное обслуживание) [[PL]]
 Ссылка на приложение: Master SKL [[P]] [[S]]
-Стэк: Kotlin, Jetpack Compose, MVI, Hilt (Dagger2), Retrofit, TEA, Kotlin Coroutines, Room, Navigation Compose, Coil, Kotlinx Serialization, WebSocket, Yandex Maps Mobile, Firebase [[S]]
+Стэк: Kotlin, Jetpack Compose, MVI, Hilt (Dagger2), Retrofit, TEA, Kotlin Coroutines, Room, Navigation Compose, Coil, Kotlinx Serialization, WebSocket, Yandex Maps Mobile, Firebase [[S]] [[SL]]
 Задачи: [[S]]
 Разработка мобильного приложения с нуля, включая самостоятельное проектирование и реализацию всей архитектуры.
 Реализация полного комплекса функционала, включая: авторизацию, работу с журналом и картой заявок, календарь, просмотр информации о заявке (детали, виды работ, использованные запчасти, вложения), чат, историю звонков, заказы запчастей, документацию по изделию.
@@ -232704,7 +232704,7 @@ ________________________________________________________________________________
 Интеграция с Firebase для мониторинга стабильности (Crashlytics) и гибкого управления конфигурацией приложения на лету (Remote Config). [[S]] [[T]]
 Android SDK • Kotlin • Jetpack Compose • MVI • Hilt • Git • Retrofit • Coroutines • Navigation Compose • WebSocket • SQLCipher • MediaCodec • Proguard/R8 • Yandex Maps Mobile • Firebase [[S]]
 Мобильное приложение ""СТРОЙКА"". [[S]] [[PL]]
-Стэк: Kotlin, Jetpack Compose, MVI, Retrofit, Kotlin Coroutines, TEA, Room, Hilt (Dagger2), Navigation Compose, Coil, Kotlinx Serialization, WebSocket [[S]]
+Стэк: Kotlin, Jetpack Compose, MVI, Retrofit, Kotlin Coroutines, TEA, Room, Hilt (Dagger2), Navigation Compose, Coil, Kotlinx Serialization, WebSocket [[S]] [[SL]]
 Задачи: [[S]]
 Проектирование и разработка мобильного приложения с нуля
 Обеспечение контроля местонахождения исполнителей и учет времени переездов между объектами с использованием служб геолокации Android.
@@ -232717,7 +232717,7 @@ Android SDK • Kotlin • Jetpack Compose • MVI • Hilt • Git • Retrofit
 Настройка и интеграция инструментов мониторинга стабильности (Firebase Crashlytics) и отладки сети (Chucker) [[S]] [[T]]
 Android SDK • Kotlin • Jetpack Compose • MVI • Hilt • Git • Retrofit • Coroutines • Navigation Compose • WebSocket [[S]]
 Мобильное приложение ""СЕРВИС"" (ГИС ЖКХ Ленинградской области). [[P]] [[S]] [[PL]]
-Стэк: Kotlin, MVVM, Fragments, Retrofit, Room, Koin, Coroutines, LD / Flow [[S]]
+Стэк: Kotlin, MVVM, Fragments, Retrofit, Room, Koin, Coroutines, LD / Flow [[S]] [[SL]]
 Задачи: [[S]]
 Добавление нового функционала (новые экраны + новые функции)
 Руководство циклом разработки мобильного клиента (Android) от прототипирования до релиза.
@@ -232734,7 +232734,7 @@ Android SDK • Kotlin • Jetpack Compose • MVI • Hilt • Git • Retrofit
 Kotlin • Retrofit • MVVM • Room • Koin • Git • Coroutines [[S]]
 
 Мобильное приложение АИС «Бригады» для Водоканала Санкт-Петербурга. [[P]] [[S]] [[PL]]
-Стэк: Java, Kotlin, MVP Retrofit, Room, Dagger2, RxJava2 [[S]]
+Стэк: Java, Kotlin, MVP Retrofit, Room, Dagger2, RxJava2 [[S]] [[SL]]
 Задачи: [[S]]
 Разработка offline версии приложения (Room + WorkManager) [[PDS]]
 Добавление нового функционала (новые экраны + новые функции)
@@ -232749,7 +232749,7 @@ Java • Kotlin • Retrofit • MVP • Room • Dagger2 • Git • RxJava2" [
 Разработчик мобильных приложений (Младший) • Мобильный разработчик
 Апрель 2021 — Июль 2021  (4 месяца)
 "Приложение для просмотра Rss-новостей. [[P]]
-Стэк: Kotlin, MVVM, XML, Retrofit, Room
+Стэк: Kotlin, MVVM, XML, Retrofit, Room [[SL]]
 Задачи:
 Получение данных из APIВерстка экранов с нуля
 Создание БД для оффлайн режима
@@ -237022,11 +237022,11 @@ DevOps-инженер • DevOps Engineer
 Ведущий инженер-разработчик(Frontend)
 Ноябрь 2021 — По настоящее время  (4 года и 4 месяца)
 "1. UI Компонента подготовки данных
-Стэк: Vue 2, Vuetify, Vuex Vue Router, OpenApi, TypeScript.
+Стэк: Vue 2, Vuetify, Vuex Vue Router, OpenApi, TypeScript. [[SL]]
 2. UI Управление запуском процесса загрузки исторических данных реестровых записей и процесса актуализации данных реестровых записей
-Стэк: Quasar 2, Typescript, Pinia, OpenApi, FSD. [[D]]
+Стэк: Quasar 2, Typescript, Pinia, OpenApi, FSD. [[D]] [[SL]]
 3.UI Подсистемы обеспечения качества данных (ПОКД)
-Стэк: Quasar 2, Typescript, Pinia, OpenApi, FSD.В двух проектах внедрил FSD архитектуру. В 3-х проектах интегрировал форматер кода Dprint. Провёл митап по Dprint для всей компании, а так же был докладчиком на внешнем митапе по frontend разработке от компании Evrone c докладом: Dprint - форматирование на максимальной скорости." [[CONF]]
+Стэк: Quasar 2, Typescript, Pinia, OpenApi, FSD.В двух проектах внедрил FSD архитектуру. В 3-х проектах интегрировал форматер кода Dprint. Провёл митап по Dprint для всей компании, а так же был докладчиком на внешнем митапе по frontend разработке от компании Evrone c докладом: Dprint - форматирование на максимальной скорости." [[CONF]] [[SL]]
 -----------
 "14454, 265117, 34721"
 Ведущий разработчик(Frontend)
@@ -239019,7 +239019,7 @@ React, TypeScript, NextJS (App router), Redux/Context, Tailwind CSS, axios, reac
 - Код ревью и менторство новых участников команды [[D]] [[S]]
 - Подбор персонала (проведение собеседований, онбординг) [[D]] [[S]]
 - Активное участие в развитии продукта (помогал бизнесу принимать оптимизированные решения) [[D]] [[S]]
-Стэк:React, TypeScript, NextJS, Redux/React-context, Webpack, CSS Module + CSSinJS, axios, react-query, react-table, react-hook-form + yup, leafleat, react-email, MaterialUI, Jest + React Testing Library" [[D]] [[S]]
+Стэк:React, TypeScript, NextJS, Redux/React-context, Webpack, CSS Module + CSSinJS, axios, react-query, react-table, react-hook-form + yup, leafleat, react-email, MaterialUI, Jest + React Testing Library" [[D]] [[S]] [[SL]]
 -----------
 "28623, 265848, 216232"
 Фронтенд разработчик (Средний) • Старший фронтенд разработчик
@@ -239029,7 +239029,7 @@ React, TypeScript, NextJS (App router), Redux/Context, Tailwind CSS, axios, reac
 - Разработка нового функционала, рефакторинг существующего кода, исправление багов [[D]]
 - Создание сложных динамических форм на основе полученных данных [[D]]
 - Реализация отображения показания данных в реальном времени в виде таблиц и графиков (Chart.JS) [[D]]
-Стэк:React, TypeScript, Redux/React-context, Webpack, GraphQL, axios, react-hook-form + formik, AntDesign, ChartJS" [[D]]
+Стэк:React, TypeScript, Redux/React-context, Webpack, GraphQL, axios, react-hook-form + formik, AntDesign, ChartJS" [[D]] [[SL]]
 ===========
 "14310, 265853, 44968"
 Менеджер проекта (Средний) • Менеджер цифровых проектов
@@ -242055,7 +242055,7 @@ Manual QA Engineer
   управления ресторанами, охватывающая все аспекты работы: от приёма и обработки заказов [[S]]
   до логистики, учёта ингредиентов, управления персоналом и бизнес-аналитики [[S]]
 
-  Используемый стек: Postman, Swagger, Kafka, Kibana, Jira, Confluence, Android Studio, Xcode, [[S]]
+  Используемый стек: Postman, Swagger, Kafka, Kibana, Jira, Confluence, Android Studio, Xcode, [[S]] [[SL]]
   DevTools, Charles Proxy, Proxyman. [[S]]
 
   Обязанности: [[S]]
@@ -242085,7 +242085,7 @@ Junior QA engineer
 "О проекте: Tillypad XL — система автоматизации для ресторанов, оптимизирующая управление [[S]] [[MIS]]
   заказами, меню и персоналом. [[S]]
 
-  Используемый стек: Android studio, Postman, Swagger, Jira, Devtools, Figma, Charles proxy, Kibana,kafka [[S]]
+  Используемый стек: Android studio, Postman, Swagger, Jira, Devtools, Figma, Charles proxy, Kibana,kafka [[S]] [[SL]]
 
   Обязанности: [[S]]
 
@@ -243907,7 +243907,7 @@ CRM-систему для бизнеса
 "18990, 267229, 1495"
 Фронтенд разработчик (Младший) • Frontend-разработчик
 Июнь 2024 — По настоящее время  (1 год и 9 месяцев)
-"Используемый стек: React, NextJS, Zustand, Radix-UI, Shadcn, framer-motion, React-Query
+"Используемый стек: React, NextJS, Zustand, Radix-UI, Shadcn, framer-motion, React-Query [[SL]]
 Обязанности:
 1. Разработка и поддержка веб-приложений с использованием стека React, Next.js, Zustand, Radix-UI, Shadcn, framer-motion и React-Query; [[D]] [[S]]
 2. Создание и поддержка кастомных UI-компонентов и библиотек (UI Kit) для многоразового использования на проектах компании; [[D]] [[S]]
@@ -243948,7 +243948,7 @@ CRM-систему для бизнеса
 "18992, 267229, "
 Фронтенд разработчик (Стажёр) • Frontend-разработчик
 Июль 2021 — Сентябрь 2021  (3 месяца)
-"Используемый стек: HTML, CSS, JavaScript
+"Используемый стек: HTML, CSS, JavaScript [[SL]]
 Обязанности:
 1. Разработка адаптивного, отзывчивого и кроссбраузерного дизайна (HTML, CSS, JavaScript); [[D]] [[S]]
 2. Написание скриптов на JS; [[D]] [[S]]
@@ -250524,7 +250524,7 @@ UX/UI тестирование;
 Разработчик мобильных приложений (Средний) • Flutter разработчик
 Январь 2024 — По настоящее время  (2 года и 3 месяца)
 "Работа над приложением МТС Travel.
-Стэк: state management - riverpod, автоген - freezed, json serializable, аналитика - Аппметрика, AppsFlyer, push-нотификация - FirebaseMessaging, Аппметрика (занимался интеграцией), используется shared preferences.
+Стэк: state management - riverpod, автоген - freezed, json serializable, аналитика - Аппметрика, AppsFlyer, push-нотификация - FirebaseMessaging, Аппметрика (занимался интеграцией), используется shared preferences. [[SL]]
 Производилась работа с deeplink, web-to-app, strapi.
 Занимался менторингом нового сотрудника. Прошел курс по наставничеству и обучению." [[RM]] [[MENT]]
 -----------
@@ -254220,7 +254220,7 @@ alpari.com, личного кабинета, платформы для торг�
 "Компания Сбер.
 Приложение SberInfra -Управление бюджетом.
 Команда 8 человек: руководитель, аналитик, DevOps, архитектор, QA, 2 Backend Java разработчика, Frontend разработчик. [[RM]]
-Стэк: React, Webpack (мигрировали на Vite), React Router 7, TypeScript, ANT Design, Emotion, CSS modules, ReduxToolkit, Dayjs, Lodash, Plop."
+Стэк: React, Webpack (мигрировали на Vite), React Router 7, TypeScript, ANT Design, Emotion, CSS modules, ReduxToolkit, Dayjs, Lodash, Plop. [[SL]]"
 -----------
 "20563, 274666, 25421"
 Фронтенд разработчик (Средний) • Frontend-разработчик
@@ -254354,7 +254354,7 @@ alpari.com, личного кабинета, платформы для торг�
 Команда 3 (с конца марта и по текущий момент): [[S]] [[D]]
 Роли: Тимлид, Scrum master, бэкендер. [[S]] [[MTH]]
 Обязанности: разработка production ready приложения.(архитектура приложения + бд), активное участие в продуктовой проработки на первых этапах, ведения отчетов по команде, защита команды перед бизнесом [[S]]
-Стэк: FastAPI, postgresql + timescaledb, faststream, pytest, pydanticV2, sqlalchemy V2 core+orm [[S]]
+Стэк: FastAPI, postgresql + timescaledb, faststream, pytest, pydanticV2, sqlalchemy V2 core+orm [[S]] [[SL]]
 В общем и целом, занимался и занимаюсь всем. Делаем REST api + api first подход (в большинстве случаев). Возможно что-то упустил про свои обязанности и задачи и стэк, прошу прощения [[S]]
 Благодарю, что дочитали до конца :)" [[S]]
 -----------
@@ -255210,7 +255210,7 @@ Go - разработчик
 
 Оптимизированы критические SQL-запросы: [[S]]
 - Ускорены отчеты по складским операциям с 15 сек до 200 мс [[S]] [[M]]
-Технологии: PostgreSQL [[S]]
+Технологии: PostgreSQL [[S]] [[SL]]
 
 Внедрена система мониторинга: [[S]]
 - Настроены дашборды Grafana для отслеживания бизнес-метрик [[S]]
@@ -260391,7 +260391,7 @@ Maintainer (Ведущий) • Ведущий maintainer
 Проект № 1 [[S]]
 Название: Проект Путешествие по России. [[S]]
 Описание: Одностаничный адаптивный сайт. [[S]]
-Стэк: HTML, CSS, Git, БЭМ, Grid Layout, Flexbox-вёрстка, Медиазапросы. [[S]]
+Стэк: HTML, CSS, Git, БЭМ, Grid Layout, Flexbox-вёрстка, Медиазапросы. [[S]] [[SL]]
 Ссылка на проект: [[S]]
 https://olegmarkof.github.io/russian-travel [[S]] [[PURL]]
 Ссылка на репозиторий: [[S]]
@@ -260399,7 +260399,7 @@ https://github.com/OlegMarkoF/russian-travel [[S]] [[PURL]]
 Проект № 2 [[S]]
 Название: Проект Mesto. [[S]]
 Описание: Одностаничный сайт с возможностью добавления изображений. [[S]]
-Стэк: HTML, CSS, JS, React, Git, БЭМ [[S]]
+Стэк: HTML, CSS, JS, React, Git, БЭМ [[S]] [[SL]]
 Функциональность: Страница позволяет добавить или удалить фотографии и gif изображения, поставить лайк или поменять аватар пользователя. [[S]]
 Вся информация хранится на сервере. Осуществлена регистрация и авторизация пользователя. [[S]]
 Ссылка на репозиторий: [[S]]
@@ -260407,7 +260407,7 @@ https://github.com/OlegMarkoF/react-mesto-api-full-gha [[S]] [[PURL]]
 Проект № 3 [[S]]
 Название: Дипломный проект. [[S]]
 Описание: Сайт с поиском по базе фильмов. [[S]] [[PDS]]
-Стэк: HTML, CSS, JS, React, Git, Express.js, mongoDB, БЭМ [[S]]
+Стэк: HTML, CSS, JS, React, Git, Express.js, mongoDB, БЭМ [[S]] [[SL]]
 Функциональность: Страница позволяет осуществить поиск фильма по названию, сохранить (либо удалить) его в избранное, а также редактировать информацию о пользователе. [[S]]
 Вся информация хранится на сервере. Осуществлена регистрация и авторизация пользователя. [[S]]
 Ссылки на репозитории (1. Фронтенд, 2. Бэкенд): [[S]]
@@ -260792,7 +260792,7 @@ React (Функциональные и Классовые компоненты),
 Тестирования нативного мобильного приложения для IOS и Android. [[D]]
 Разработка тестовой стратегии. [[D]]
 Деплой тестовых сборок на стенды.
-Стэк: Jira, Testrail, Postman, SQL, Confluence, GitLab, Android Studio и Xcode."
+Стэк: Jira, Testrail, Postman, SQL, Confluence, GitLab, Android Studio и Xcode. [[SL]]"
 ===========
 "21959, 276287, 62143"
 Веб-разработчик • Веб-разработчик
@@ -263309,7 +263309,7 @@ https://www.afisha.ru/rests/restaurants_mediakit.pdf"
 Фронтенд разработчик • Frontend developer
 Январь 2020 — Июнь 2020  (6 месяцев)
 "Разрабатывал BFF & Frontend для системы — https://parity.com/ [[PDS]] [[PURL]]
-Используемый стек: Node, Typescript, React, Mobx"
+Используемый стек: Node, Typescript, React, Mobx [[SL]]"
 -----------
 "24922, 277210, 163254"
 Web master
@@ -265829,7 +265829,7 @@ Openshift - перенос веб-приложения с СУБД в OCP, со�
 • уменьшил частоту сбоев с 3.84% до 0.78% [[D]] [[M]]
 • увеличил процент дозвона на приложение с 48.3% до 72.26%, что привело росту доходов с проекта [[D]] [[M]]
 • задизайнил, разработал и выпустил в релиз новое приложение полностью на Jetpack Compose [[D]]
-Стэк: Kotlin [[D]]
+Стэк: Kotlin [[D]] [[SL]]
 • Jetpack Compose [[D]]
 • Retrofit [[D]]
 • Moshi [[D]]
@@ -270254,7 +270254,7 @@ Fullstack разработка веб-приложений (React, Next.js + Nod
 Фронтенд разработчик (Младший) • Младший фронтенд разработчик
 Январь 2024 — Май 2024  (5 месяцев)
 "Приложение для проведения тестирования
-Стэк: React, Vite, TypeScript, React Router, axios + Tanstack Query, React Hook Form + zod- Выбрал стэк и выстроил архитектуру проекта
+Стэк: React, Vite, TypeScript, React Router, axios + Tanstack Query, React Hook Form + zod- Выбрал стэк и выстроил архитектуру проекта [[SL]]
 - Настроил eslint, prettier
 - Реализовал:
 1) запросы и хуки к бэку при помощи axios и React Query [[D]]
@@ -273719,7 +273719,7 @@ HCL Designer (разбор кода, изменение под нужды пре
 Технологии: ptGui, pano2VR, Adobe Photoshop [[S]] [[SL]]
 
 Фотоальбомы: Фотосъемка школьных портретов, разработка дизайна и верстка альбомов, подготовка альбома к печати в типографии. [[S]]
-Технологии: Adobe Photoshop" [[S]]
+Технологии: Adobe Photoshop" [[S]] [[SL]]
 ===========
 "12117, 280248, 31440"
 Преподаватель
@@ -273820,7 +273820,7 @@ Hivex Group - проектная компания. Разработка веб-�
 Фронтенд разработчик (Старший) • Frontend developer
 Март 2021 — Сентябрь 2024  (3 года и 7 месяцев)
 "Внутренние проекты одного из департаментов ВТБ.
-Стэк: React (hooks).
+Стэк: React (hooks). [[SL]]
 Управление разработкой нескольких фронтов, разработка общих библиотек. [[D]]
 Из интересных задач:
 через Module Federation встроил приложение в несколько ""каналов"" (мастер-приложений)
@@ -273851,13 +273851,13 @@ Full-stack web developer
 Фронтенд разработчик • Frontend developer
 Март 2019 — Август 2019  (6 месяцев)
 "Виджет Чата поддержки для https://www.mos.ru/ [[P]] [[PURL]]
-Стэк: Vue, Vuex, SignalR (вебсокеты)."
+Стэк: Vue, Vuex, SignalR (вебсокеты). [[SL]]"
 -----------
 "36620, 280337, "
 Фронтенд разработчик • Frontend developer
 Май 2018 — Октябрь 2019  (1 год и 6 месяцев)
 "Проект Онлайн-кинотеатр ViP Play: https://vipplay.ru/ [[PURL]]
-Стэк: Vue (Nuxt), vuex. SPA с поддержкой SSR.
+Стэк: Vue (Nuxt), vuex. SPA с поддержкой SSR. [[SL]]
 Для написания плеера использовал Video.js и Clappr.js.
 
 Много занимался оптимизацией скорости загрузки приложения (оптимизации webpack, асинхронные компоненты, google lighthouse)
@@ -275677,7 +275677,7 @@ DevOps-инженер (Средний) • DevOps инженер
 "- Принимал участие в разработке CRM. [[D]]
 - Разрабатывал UI компоненты. [[D]]
 
-Стек: JavaScript · HTML · CSS" [[DELETE]]
+Стек: JavaScript · HTML · CSS" [[DELETE]] [[SL]]
 ===========
 "22081, 284623, 212802"
 UI/UX дизайнер (Ведущий) • Team Lead Discovery
@@ -280136,7 +280136,7 @@ UX/UI-дизайнер
 Сбор и согласование требований заказчика. [[D]]
 Постановка задач для разработки программного обеспечения. [[D]]
 Разработка архитектурных схем, схем автоматизируемых процессов. [[D]]
-Стэк технологий:Java ScriptPytonPostgress SQL
+Стэк технологий:Java ScriptPytonPostgress SQL [[SL]]
 SQLiteMangoDBЕнисей DB"
 -----------
 "36241, 345965, "
@@ -281304,7 +281304,7 @@ Elasticsearch (Kibana, APM) Swagger, Postman, Gravitee.io"
 - мониторинг состояния сервисов через elastic-apm, prometheus + grafana, анализ логов в ELK [[S]]
 - управление инфраструкторой через kubernetes, Lens [[S]]
 - работа в команде, задачи и тайм-трекинг в системе Jira [[S]]
-Стэк: микросервисы, асинхронные технологи, fastapi, aiohttp, pydantic, postgresql, tortoise-orm, SQLalchemy, arq, pytest, docker" [[S]]
+Стэк: микросервисы, асинхронные технологи, fastapi, aiohttp, pydantic, postgresql, tortoise-orm, SQLalchemy, arq, pytest, docker" [[S]] [[SL]]
 -----------
 "24935, 346769, "
 Бэкенд разработчик • Backend developer
@@ -282812,7 +282812,7 @@ Affiliate система (python + django) [[S]] [[T]] [[1]]
 Главный инженер по разработке
 Июнь 2019 — По настоящее время  (6 лет и 10 месяцев)
 "Разработка внутреннего приложения для сотрудников банка.
-Стэк: Kotlin, Compose, Flow, Hilt, MVVM/MVI, Coroutines" [[DELETE]]
+Стэк: Kotlin, Compose, Flow, Hilt, MVVM/MVI, Coroutines" [[DELETE]] [[SL]]
 -----------
 "25985, 347673, 30260"
 инженер-программист
@@ -282830,7 +282830,7 @@ Affiliate система (python + django) [[S]] [[T]] [[1]]
 - управления заявкой: назначение ответственного, отработка [[S]]
 - доступа к технической и нормативно-справочной документации, хранящейся в ERP-системе предприятия [[S]]
 Участие принимал посильное ввиду неоптыности (доработка экранов, багфикс), инициировал применить там Hilt. Работа длилась около месяца. [[S]]
-Стэк: Kotlin, Retrofit, Hilt, Navigation Component, Coroutines, MVVM, Gson [[S]]
+Стэк: Kotlin, Retrofit, Hilt, Navigation Component, Coroutines, MVVM, Gson [[S]] [[SL]]
 Архитектура - Single-activity MVVM [[S]]
 
 2. Android-клиент раздела ""Мнения"" оф. сайта ПАО ""ГПН"" инструмента формирования и просмотра [[S]]
@@ -282847,7 +282847,7 @@ Affiliate система (python + django) [[S]] [[T]] [[1]]
 реализовывал сценарии пользовательского взаимодействия, исправлял баги, общался с [[S]]
 бэкенд-разработчиками, дизайнерами и аналитиками подрядчика, обменивался опытом с коллегами. [[S]]
 Инициировал применение Recycler-based UI с делегированными адаптерами для лучшего переиспользования кода [[S]]
-Стэк: Kotlin, Retrofit, Dagger 2, Firebase, Glide, Coroutines, Gson, Yandex maps API Jetpack (Data [[S]]
+Стэк: Kotlin, Retrofit, Dagger 2, Firebase, Glide, Coroutines, Gson, Yandex maps API Jetpack (Data [[S]] [[SL]]
 Binding, ViewModel, LiveData, Lifecycle) [[S]]
 Архитектура - Single-activity MVVM [[S]]
 Ссылка в Google Play: [[S]]
@@ -282869,7 +282869,7 @@ https://play.google.com/store/apps/details?id=ru.gazpromneft.mnenia [[S]] [[PURL
 
 Разрабатывал в большой команде ок. 1,5 месяцев (17-19 чел, 2 Android-разработчика Junior+ уровня), [[S]] [[M]]
 исправлял баги, реализовал сценарий настройки пользовательских интересов. [[S]]
-Стэк: Kotlin, Retrofit, Dagger 2, Firebase, Glide, Coroutines, Gson, Jetpack(Data Binding, ViewModel, [[S]]
+Стэк: Kotlin, Retrofit, Dagger 2, Firebase, Glide, Coroutines, Gson, Jetpack(Data Binding, ViewModel, [[S]] [[SL]]
 LiveData, Lifecycle, Navigaton Component), Kotlin Flow [[S]]
 Архитектура - Single-activity MVVM + Global UI Event Bus [[S]]
 Ссылка в Google Play: https://play.google.com/store/apps/details?id=ru.gazpromneft.tenders" [[S]] [[PURL]]
@@ -283603,7 +283603,7 @@ iOS Cтажер
 "19120, 348271, 26"
 Фронтенд разработчик (Средний) • Middle Frontend Developer
 Январь 2023 — По настоящее время  (3 года и 2 месяца)
-"Используемый стек:JavaScript/ES6, React, TypeScript, Redux, GraphQL, HTML, CSS, SCSS, React Router, Redux Toolkit, Jest, react-window [[S]]
+"Используемый стек:JavaScript/ES6, React, TypeScript, Redux, GraphQL, HTML, CSS, SCSS, React Router, Redux Toolkit, Jest, react-window [[S]] [[SL]]
 Обязанности и достижения: [[S]]
 Занимался рефакторингом большой таблицы (> 3000 строк), оптимизировал таблицу с помощью window'инга
 Уменьшил время отклика на странице на 90%, работа с профилировщиком (profiler). [[M]]
@@ -294130,7 +294130,7 @@ CRM и таск менеджер на базе ИИ и Векторной баз
 Задачи:
 -Построение сервиса для мониторинга рабочих машин в сети [[P]]
 - Web based vnc client and server automated service [[D]]
-Стэк: .Net
+Стэк: .Net [[SL]]
 Команда: 4 человек"
 ===========
 "26690, 356554, 95193"
@@ -295156,7 +295156,7 @@ Django 3.2, DRF, JWT + Joser, Redoc, Requests. [[1]]
 5. Ввёл системное исследовательское тестирование в каждом спринте, что уменьшило ""эффект пестицида"" [[S]] [[ACH]]
 6. Предложил ротацию модулей между QA - снизилось ""замыливание глаз"", вырос процент найденных дефектов. [[S]] [[ACH]]
 7. Обновил базу тест-кейсов и подготовил онбординг-гайд - новые QA стали входить в проект быстрее. [[S]]
-Стэк: Postman, Charles, DevTools, DBeaver, Jira, Confluence, Firebase Crashlytics, Android Studio, Xcode, Kibana, Kafka, Jenkins, WebSocket, WebRTC. [[S]]
+Стэк: Postman, Charles, DevTools, DBeaver, Jira, Confluence, Firebase Crashlytics, Android Studio, Xcode, Kibana, Kafka, Jenkins, WebSocket, WebRTC. [[S]] [[SL]]
 Работа по Scrum." [[S]] [[ACH]] [[MTH]]
 -----------
 "35549, 357036, 43817"
@@ -295180,7 +295180,7 @@ Django 3.2, DRF, JWT + Joser, Redoc, Requests. [[1]]
 3. Создал наборы критичных сценариев для COVID-модулей - снизилось число инцидентов на проде [[S]] [[ACH]]
 4. Разработал чек-лист для комплексной проверки XML - Java - API - БД - UI - команда взяла как стандарт, регрессионные ошибки упали на 30–40% [[S]] [[M]]
 5. Быстро закрывал прод-инциденты: анализ логов, воспроизведение, проверка фиксов. [[S]] [[ACH]]
-Стэк: Jira, Confluence, Git, SVN, Postman, SoapUI, DevTools, DBeaver, low-code платфома [[S]]
+Стэк: Jira, Confluence, Git, SVN, Postman, SoapUI, DevTools, DBeaver, low-code платфома [[S]] [[SL]]
 Команда: Тест-лид, Автоматизатор, Техлид, Backend (3 разработчика), Frontend (2 разработчика), Бизнес-аналитик, DevOps, QA-инженеры (3 человека, включая меня). [[S]]
 Работал по Scrum: дейлики, планирование, демо, ретро, релизный цикл." [[S]] [[ACH]] [[MTH]] [[AGL]]
 ===========
@@ -296201,7 +296201,7 @@ Java-разработчик
 - Оптимизировал работу с кешем, заменив Spring Simple Cache на Redis, что позволило устранить утечку памяти, вызванную отсутствием TTL в старом решении [[S]] [[MIS]] [[PW]] [[RES]] [[1]]
 - Внедрил асинхронную обработку запросов, что позволило понизить среднюю нагрузку системы на 30%, обеспечив более стабильную работу при высоких нагрузках [[S]] [[M]] [[MIS]] [[PW]] [[1]]
 
-Стэк: Java SE, Spring Framework (Data, JPA, Cloud, Security), Spring Boot, PostgreSQL, Redis, ClickHouse, Apache Kafka, ELK, Grafana, Prometheus, JUnit, Maven, Docker, Kubernetes, Gitlab CI, Jira, Confluence." [[S]] [[T]] [[1]]
+Стэк: Java SE, Spring Framework (Data, JPA, Cloud, Security), Spring Boot, PostgreSQL, Redis, ClickHouse, Apache Kafka, ELK, Grafana, Prometheus, JUnit, Maven, Docker, Kubernetes, Gitlab CI, Jira, Confluence." [[S]] [[T]] [[1]] [[SL]]
 -----------
 "27878, 357295, "
 Java-разработчик
@@ -297776,7 +297776,7 @@ Fullstack-разработчик (Django)
 - Достиг 85% покрытия кода unit и интеграционными тестами, что позволило значительно снизить количество багов [[M]] [[S]]
 - Провел профилирование и оптимизацию сложных SQL запросов, что сократило время их выполнения на 50% и снизило нагрузку на серверы на 40% [[M]] [[S]]
 - Оптимизировал и отрефакторил крупный модуль приложения, улучшив читаемость, производительность и поддерживаемость [[D]] [[S]]
-Стэк:PHP 8.2, Laravel 10, Redis, RabbitMQ, MySQL, Docker [[D]] [[S]]
+Стэк:PHP 8.2, Laravel 10, Redis, RabbitMQ, MySQL, Docker [[D]] [[S]] [[SL]]
 Команда:10 Back, 3 Front, 2 Systems Analyst, 3 Test, 1 DevOps" [[M]] [[S]]
 -----------
 "28782, 357685, "
@@ -297795,7 +297795,7 @@ Fullstack-разработчик (Django)
 - Разработал и внедрил многофункциональную систему корзины товаров с поддержкой сложной бизнес-логики [[D]]
 - Реализовал гибкую систему сравнения товаров [[D]]
 - Внедрил инструменты для автоматического форматирования кода, что позволило добиться единого стиля написания кода на проекте [[D]]
-Стэк:PHP 8.0-8.1, Laravel 8-9, MySQL, Redis, RabbitMQ, Docker, Swagger [[D]]
+Стэк:PHP 8.0-8.1, Laravel 8-9, MySQL, Redis, RabbitMQ, Docker, Swagger [[D]] [[SL]]
 Команда:5 Back, 4 Front, 3 Mobile, 2 Test, 2 Project Manager, 1 DevOps"
 ===========
 "28752, 357688, 50"
@@ -302765,7 +302765,7 @@ Fullstack-разработчик
 "Участвовал в крупных проектах для государственных организаций, работая в команде из 5+ подрядных компаний.
 Реализовал SOAP-сервисы для обмена данными между внутренними и внешними системами. [[D]]
 Вел разработку проектов с нуля: архитектура, backend и интеграции (под NDA). [[AP]]
-Используемый стек: PHP, Yii2, MySQL, jQuery, XML, SOAP, REST API."
+Используемый стек: PHP, Yii2, MySQL, jQuery, XML, SOAP, REST API. [[SL]]"
 -----------
 "33469, 359750, "
 Веб-разработчик
@@ -303591,7 +303591,7 @@ BackEnd Developer
 - настрока CI/CD; [[D]]
 - доработка функционала по работе с NFS хранилищами; [[D]]
 - доработка функционала по работе с кластером(dlm, gfs2, sbd, watchdog). [[D]]
-Стэк: Python, Qemu-KVM, Django, LibVirt, Linux, Nginx"
+Стэк: Python, Qemu-KVM, Django, LibVirt, Linux, Nginx [[SL]]"
 -----------
 "33925, 360109, 21652"
 Python-разработчик
@@ -304069,7 +304069,7 @@ DevOps-инженер (Средний) • DevOps
 Менеджер проекта (Ведущий) • Founder
 Апрель 2021 — Май 2024  (3 года и 2 месяца)
 "— Курировал разработку цифрового проекта с распределёнными командами (20–30 специалистов) — успешно запущено 2 продукта с активной аудиторией. [[M]]
-Стэк: C++, C#, SQL, Web (фронт + бэк), KOTLIN, Lua;
+Стэк: C++, C#, SQL, Web (фронт + бэк), KOTLIN, Lua; [[SL]]
 — Организовал полный цикл рекрутинга; [[D]]
 — Внедрил процессы автоматизации (таск-трекеры, отчётность); [[D]]
 — Разработал систему поддержки и работы с комьюнити — увеличил активность пользователей и повысил уровень удержания аудитории. [[D]]
@@ -307374,7 +307374,7 @@ Frontend разработчик
 4) Мигрировал webpack на rsbuild, что ускорило холодную сборку ~x10, внедрил hmr, и другие сервисные штуки - хеплер для рендеринга vue компонентов в .html темплейтах, i18n, обновил зависимости переписывая deprecated. [[M]] [[P]]
 5) Интегрировал интернализацию для фронта (i18n) [[D]]
 
-Стэк: vue2/3, vitest, rsbuild/webpack, ssr"
+Стэк: vue2/3, vitest, rsbuild/webpack, ssr [[SL]]"
 -----------
 "23703, 367175, "
 Frontend разработчик
@@ -310591,7 +310591,7 @@ Dagger 2, RxAndroid, MVP и Moxy, Custom View, локализация арабс
 Взаимодействие с командой разработки для создания новых фич
 Внедрение в приложение нативного модуля для использования Яндекс карт
 Ревью коллег, помощь в развитии персонала
-Стэк: React Native, Redux + Redux Saga"
+Стэк: React Native, Redux + Redux Saga [[SL]]"
 -----------
 "31838, 379973, 59223"
 Младший Веб-разработчик
@@ -310601,7 +310601,7 @@ Dagger 2, RxAndroid, MVP и Moxy, Custom View, локализация арабс
 Корзина для добавления товаров;
 Логика оформления заказа с возможность добавления экстра пунктов;
 Динамический роутинг;
-Стэк: React, Redux toolkit, TypeScript, Webpack
+Стэк: React, Redux toolkit, TypeScript, Webpack [[SL]]
 
 SPA приложение для развития и обучения сотрудников [[P]]
 Страница авторизации, логика авторизации
@@ -316417,7 +316417,7 @@ IT Technician / Software Engineer
 "13350, 387167, 154690"
 Фронтенд разработчик (Средний) •
 Июль 2022 — Март 2025  (2 года и 9 месяцев)
-"Используемый стек: React 18, Redux, Vue2/Vue3, Vuex, Pinia, Typescript, Swagger [[S]]
+"Используемый стек: React 18, Redux, Vue2/Vue3, Vuex, Pinia, Typescript, Swagger [[S]] [[SL]]
 Отвечала за разработку продуктов компании: [[S]]
 https://digdes.ru/products/avtomatizirovannoe-rabochee-mesto-obhodchika (приложение для автоматического формирования отчета по уязвимостям на производстве)https://digdes.ru/products/informatsionnaya-sistema-kollegialnyh-organov-areopad (приложение для организации совещаний) [[S]] [[PURL]]
 Задачи: [[S]]
@@ -316428,7 +316428,7 @@ https://digdes.ru/products/avtomatizirovannoe-rabochee-mesto-obhodchika (при�
 "13351, 387167, "
 Фулстек разработчик (Младший) • фуллстек-разработчик
 Февраль 2020 — Март 2022  (2 года и 2 месяца)
-"Используемый стек: Django, Django Rest Framework, React, JS, Less/Sass [[S]]
+"Используемый стек: Django, Django Rest Framework, React, JS, Less/Sass [[S]] [[SL]]
 Frontend: [[S]]
 верстка по макетам из Figmaдобавление всей необходимой бизнес-логики (чаще всего, валидация и отправка форм/фильтрация и сортировка карточек) [[D]]
 интеграция с бэкендом [[S]] [[D]]
@@ -318718,7 +318718,7 @@ Frontenfd-разработчик
 - Скрипт для системы скидок в зависимости от времени [[D]]
 - Система добавления бонусных пицц при выполнении условий [[D]]
 - Отправка данных о заказе в WhatsApp [[D]]
-Стек: JS"
+Стек: JS [[SL]]"
 -----------
 "14818, 389906, "
 Frontent-разработчик
@@ -320810,7 +320810,7 @@ https://play.google.com/store/apps/details?id=com.reshigo.reshigo" [[S]] [[PURL]
 Фронтенд разработчик (Средний) • Frontend-разработчик
 Март 2023 — Август 2023  (6 месяцев)
 "Разработка социальной сети в составе команды из 11 человек. 8 членов команды занимались frontend частью приложения, а 3-е backend. В мои обязанности входило создание форм отправки сообщений, создание раскрывающихся списков, доработка ul kit, взаимодействие с сервером, создание карточек пользователей и услуг, создание loader ui, адаптированнее верстки под мобильные устройства. [[DP]] [[P]]
-Стэк: React, axios, mui, react-routerState manager: React Context
+Стэк: React, axios, mui, react-routerState manager: React Context [[SL]]
 Сборщик: Vite"
 -----------
 "15270, 393900, 59181"
@@ -321354,7 +321354,7 @@ UI/UX дизайнер (Младший) • UX/UI дизайнер
 Разработка интеграционных, e2e и функциональных тестов [[D]]
 Разработка автотестов для тестирования API(RestAssured), UI(Selenuim) и desktop приложений(Appium) [[D]]
 Нагрузочное тестирование
-Стэк технологий:Kotlin, Kotest, gradle, RabbitMQ, oracle sql, MS sql, Appium, Jenkins, Allure"
+Стэк технологий:Kotlin, Kotest, gradle, RabbitMQ, oracle sql, MS sql, Appium, Jenkins, Allure [[SL]]"
 ===========
 "15742, 394509, "
 DevOps-инженер • DevOps engineer
@@ -322107,7 +322107,7 @@ Infrastructure Developer (Ведущий) • Lead Software Developer
 - Разработан state submission api для быстрой подачи данных на сайт штата, что позволило сократить время сотрудников на выполнение данного процесса [[D]] [[S]] [[RES]]
 - Успешно реализован рефакторинг крупного проекта, что позволило сократить количество ошибок на 50 %, повысив устойчивость кода и эффективность работы [[S]]
 - Принимал участие в разработке архитектуры приложения, проектировании базы данных. [[D]] [[S]]
-Стэк: React.js, TypeScript, 8base Console (app.8base.com), Node.js, Apollo, Material." [[M]] [[MIS]] [[T]] [[S]]
+Стэк: React.js, TypeScript, 8base Console (app.8base.com), Node.js, Apollo, Material." [[M]] [[MIS]] [[T]] [[S]] [[SL]]
 -----------
 "15937, 395595, 35502"
 Фронтенд разработчик (Средний) • Middle Frontend Developer
@@ -322774,7 +322774,7 @@ Python-разработчик (обучение)
 Систематизировал и декомпозировал кейсы, что упростило их использование и поддержание актуальности. Также это позволило оптимально переиспользовать кейсы и формировать необходимые тестовые наборы [[S]] [[ACH]]
 - Осуществлял разбор инцидентов, логов, анализ обращений заказчиков [[S]] [[ACH]]
 - Проводил демо новых фич для клиентов [[S]] [[ACH]]
-Стэк: Zephyr, Jira, API, REST, HTTP/HTTPS, Insomnia, Swagger, DevTools, PostgreSQL, DBeaver, Jenkins, BitBucket, DropApp (аналог OpenShift)" [[S]]
+Стэк: Zephyr, Jira, API, REST, HTTP/HTTPS, Insomnia, Swagger, DevTools, PostgreSQL, DBeaver, Jenkins, BitBucket, DropApp (аналог OpenShift)" [[S]] [[SL]]
 -----------
 "16059, 396456, 34573"
 Инженер по ручному тестированию (Младший) • QA Manual
@@ -322807,7 +322807,7 @@ Python-разработчик (обучение)
 - Создал mind map в Miro, отображающий функциональности данной системы [[D]]
 - Создал чек-лист для проведения регресса перед релизом новой версии системы для голосования [[D]]
 - Участвовал в оптимизации массовой обработки документов системой, что позволило сократить время операции в 3 раза [[M]]
-Стэк: YouTrack, Jira, Miro, PostgreSQL, DBeaver, Postman, TeamCity"
+Стэк: YouTrack, Jira, Miro, PostgreSQL, DBeaver, Postman, TeamCity [[SL]]"
 ===========
 "16072, 396491, 34"
 Продуктовый дизайнер (Старший) • Product designer
@@ -323728,7 +323728,7 @@ Telegram-бот для управления приложением;
 Фронтенд разработчик (Стажёр) • Проект: Tenzies (реализация игровых механик)
 Декабрь 2024 — Январь 2025  (2 месяца)
 "Реализовал в качестве финального проекта по учебному курсу ""Основы React"" вариацию игры ""Tenzies"" c интерактивным интерфейсом и динамическими элементами. [[PL]]
-Используемый стек: React, JavaScript
+Используемый стек: React, JavaScript [[SL]]
 ● Написал логику игры с сохранением состояния при помощи React hooks (useState, useEffect, useRef). [[D]]
 ● Применил адаптивную верстку для корректного отображения на различных устройствах [[D]]
 ● Обеспечил взаимодействие элементов и оптимизировал рендеринг элементов [[D]]
